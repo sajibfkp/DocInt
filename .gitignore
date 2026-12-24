@@ -1,0 +1,20 @@
+# secrets / local config
+config/appsettings.json
+frontend/.env.local
+.env
+# runtime data (uploads, embedded database)
+storage/
+# python
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# node
+frontend/node_modules/
+frontend/.next/
+frontend/next-env.d.ts
+frontend/tsconfig.tsbuildinfo
+# large generated sample (rebuild with: python samples/generate_samples.py --large)
+samples/large/
+eval/run-*.log
+docs/userguide-build/node_modules/

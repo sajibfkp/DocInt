@@ -1,0 +1,1475 @@
+{
+  "mode": "configured",
+  "run_at": "2026-12-24T09:46:32",
+  "machine": "Windows 11, Intel64 Family 6 Model 140 Stepping 2, GenuineIntel, 8 logical CPUs",
+  "llm_chain": [
+    {
+      "provider": "ollama",
+      "model": "llama3.2:3b",
+      "available": true,
+      "last_error": null
+    }
+  ],
+  "files": {
+    "bad_corrupted.pdf": {
+      "accepted": true,
+      "upload_error": null,
+      "category": "corrupted",
+      "expect": "fail",
+      "outcome": "failed",
+      "error": "PDF cannot be opened: Failed to open file <file> as type pdf.",
+      "pages": null,
+      "seconds": null,
+      "providers": [],
+      "issue_codes": [],
+      "expected_issues": [],
+      "review": []
+    },
+    "bad_corrupted.xlsx": {
+      "accepted": true,
+      "upload_error": null,
+      "category": "corrupted",
+      "expect": "fail",
+      "outcome": "failed",
+      "error": "XLSX cannot be parsed: File is not a zip file",
+      "pages": null,
+      "seconds": null,
+      "providers": [],
+      "issue_codes": [],
+      "expected_issues": [],
+      "review": []
+    },
+    "bad_empty.csv": {
+      "accepted": false,
+      "upload_error": "file is empty",
+      "category": "corrupted",
+      "expect": "reject",
+      "outcome": "rejected"
+    },
+    "bad_encrypted.pdf": {
+      "accepted": true,
+      "upload_error": null,
+      "category": "corrupted",
+      "expect": "fail",
+      "outcome": "failed",
+      "error": "PDF is password-protected",
+      "pages": null,
+      "seconds": null,
+      "providers": [],
+      "issue_codes": [],
+      "expected_issues": [],
+      "review": []
+    },
+    "bad_fake_image.png": {
+      "accepted": false,
+      "upload_error": "content does not match a supported IMAGE file (corrupted or wrong extension)",
+      "category": "corrupted",
+      "expect": "reject",
+      "outcome": "rejected"
+    },
+    "form_invoice.xlsx": {
+      "accepted": true,
+      "upload_error": null,
+      "category": "spreadsheet_form",
+      "expect": "success",
+      "outcome": "completed",
+      "error": null,
+      "pages": 1,
+      "seconds": 64.026,
+      "providers": [
+        "ollama"
+      ],
+      "issue_codes": [],
+      "expected_issues": [],
+      "review": [
+        "ok"
+      ],
+      "comparisons": [
+        {
+          "invoice_number": true,
+          "invoice_date": true,
+          "supplier_name": true,
+          "customer_name": true,
+          "currency": true,
+          "subtotal": true,
+          "tax": true,
+          "total": true,
+          "_lines_expected": 3,
+          "_lines_matched": 3,
+          "_lines_extra": 0,
+          "_lines_count_exact": true
+        }
+      ],
+      "invoices_expected": 1,
+      "invoices_found": 1
+    },
+    "image_classic_1.png": {
+      "accepted": true,
+      "upload_error": null,
+      "category": "image",
+      "expect": "success",
+      "outcome": "needs_review",
+      "error": null,
+      "pages": 1,
+      "seconds": 63.296,
+      "providers": [
+        "ollama"
+      ],
+      "issue_codes": [
+        "FILLED_BY_RULES",
+        "LOW_CONFIDENCE",
+        "UNGROUNDED_VALUE"
+      ],
+      "expected_issues": [],
+      "review": [
+        "needs_review"
+      ],
+      "comparisons": [
+        {
+          "invoice_number": true,
+          "invoice_date": true,
+          "supplier_name": true,
+          "customer_name": true,
+          "currency": true,
+          "subtotal": true,
+          "tax": true,
+          "total": true,
+          "_lines_expected": 3,
+          "_lines_matched": 3,
+          "_lines_extra": 0,
+          "_lines_count_exact": true
+        }
+      ],
+      "invoices_expected": 1,
+      "invoices_found": 1
+    },
+    "image_classic_3.jpg": {
+      "accepted": true,
+      "upload_error": null,
+      "category": "image",
+      "expect": "success",
+      "outcome": "needs_review",
+      "error": null,
+      "pages": 1,
+      "seconds": 53.818,
+      "providers": [
+        "ollama"
+      ],
+      "issue_codes": [
+        "FILLED_BY_RULES",
+        "LOW_CONFIDENCE",
+        "UNGROUNDED_VALUE"
+      ],
+      "expected_issues": [],
+      "review": [
+        "needs_review"
+      ],
+      "comparisons": [
+        {
+          "invoice_number": true,
+          "invoice_date": true,
+          "supplier_name": true,
+          "customer_name": true,
+          "currency": true,
+          "subtotal": true,
+          "tax": true,
+          "total": true,
+          "_lines_expected": 1,
+          "_lines_matched": 1,
+          "_lines_extra": 0,
+          "_lines_count_exact": true
+        }
+      ],
+      "invoices_expected": 1,
+      "invoices_found": 1
+    },
+    "image_minimal_4_poor.jpg": {
+      "accepted": true,
+      "upload_error": null,
+      "category": "image_poor",
+      "expect": "success",
+      "outcome": "needs_review",
+      "error": null,
+      "pages": 1,
+      "seconds": 137.051,
+      "providers": [
+        "ollama"
+      ],
+      "issue_codes": [
+        "AI_RULES_DISAGREE",
+        "FILLED_BY_RULES",
+        "LOW_CONFIDENCE",
+        "MISSING_FIELD",
+        "TOTAL_MISMATCH",
+        "UNGROUNDED_VALUE",
+        "UNUSUAL_TAX_RATE"
+      ],
+      "expected_issues": [],
+      "review": [
+        "needs_review"
+      ],
+      "comparisons": [
+        {
+          "invoice_number": true,
+          "invoice_date": true,
+          "supplier_name": false,
+          "customer_name": false,
+          "currency": false,
+          "subtotal": false,
+          "tax": true,
+          "total": true,
+          "_lines_expected": 6,
+          "_lines_matched": 2,
+          "_lines_extra": 8,
+          "_lines_count_exact": false
+        }
+      ],
+      "invoices_expected": 1,
+      "invoices_found": 1
+    },
+    "image_multipage.tiff": {
+      "accepted": true,
+      "upload_error": null,
+      "category": "tiff_multipage",
+      "expect": "success",
+      "outcome": "needs_review",
+      "error": null,
+      "pages": 2,
+      "seconds": 196.042,
+      "providers": [
+        "ollama"
+      ],
+      "issue_codes": [
+        "FILLED_BY_RULES",
+        "LOW_CONFIDENCE",
+        "UNGROUNDED_VALUE"
+      ],
+      "expected_issues": [],
+      "review": [
+        "needs_review",
+        "needs_review"
+      ],
+      "comparisons": [
+        {
+          "invoice_number": true,
+          "invoice_date": true,
+          "supplier_name": true,
+          "customer_name": true,
+          "currency": true,
+          "subtotal": true,
+          "tax": true,
+          "total": true,
+          "_lines_expected": 5,
+          "_lines_matched": 5,
+          "_lines_extra": 0,
+          "_lines_count_exact": true
+        },
+        {
+          "invoice_number": true,
+          "invoice_date": true,
+          "supplier_name": true,
+          "customer_name": true,
+          "currency": true,
+          "subtotal": true,
+          "tax": true,
+          "total": true,
+          "_lines_expected": 4,
+          "_lines_matched": 4,
+          "_lines_extra": 0,
+          "_lines_count_exact": true
+        }
+      ],
+      "invoices_expected": 2,
+      "invoices_found": 2
+    },
+    "image_receipt_2.png": {
+      "accepted": true,
+      "upload_error": null,
+      "category": "image",
+      "expect": "success",
+      "outcome": "completed",
+      "error": null,
+      "pages": 1,
+      "seconds": 64.922,
+      "providers": [
+        "ollama"
+      ],
+      "issue_codes": [],
+      "expected_issues": [],
+      "review": [
+        "ok"
+      ],
+      "comparisons": [
+        {
+          "invoice_number": true,
+          "invoice_date": true,
+          "supplier_name": true,
+          "customer_name": true,
+          "currency": true,
+          "subtotal": true,
+          "tax": true,
+          "total": true,
+          "_lines_expected": 1,
+          "_lines_matched": 1,
+          "_lines_extra": 0,
+          "_lines_count_exact": true
+        }
+      ],
+      "invoices_expected": 1,
+      "invoices_found": 1
+    },
+    "ledger_legacy.xls": {
+      "accepted": true,
+      "upload_error": null,
+      "category": "spreadsheet_register",
+      "expect": "success",
+      "outcome": "completed",
+      "error": null,
+      "pages": 1,
+      "seconds": 5.25,
+      "providers": [
+        "structured"
+      ],
+      "issue_codes": [],
+      "expected_issues": [],
+      "review": [
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "comparisons": [
+        {
+          "invoice_number": true,
+          "invoice_date": true,
+          "supplier_name": true,
+          "customer_name": true,
+          "currency": true,
+          "subtotal": true,
+          "tax": true,
+          "total": true
+        },
+        {
+          "invoice_number": true,
+          "invoice_date": true,
+          "supplier_name": true,
+          "customer_name": true,
+          "currency": true,
+          "subtotal": true,
+          "tax": true,
+          "total": true
+        },
+        {
+          "invoice_number": true,
+          "invoice_date": true,
+          "supplier_name": true,
+          "customer_name": true,
+          "currency": true,
+          "subtotal": true,
+          "tax": true,
+          "total": true
+        }
+      ],
+      "invoices_expected": 3,
+      "invoices_found": 3
+    },
+    "payables_export.csv": {
+      "accepted": true,
+      "upload_error": null,
+      "category": "spreadsheet_register",
+      "expect": "success",
+      "outcome": "completed",
+      "error": null,
+      "pages": 1,
+      "seconds": 2.933,
+      "providers": [
+        "structured"
+      ],
+      "issue_codes": [],
+      "expected_issues": [],
+      "review": [
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "comparisons": [
+        {
+          "invoice_number": true,
+          "invoice_date": true,
+          "supplier_name": true,
+          "customer_name": true,
+          "currency": true,
+          "subtotal": true,
+          "tax": true,
+          "total": true
+        },
+        {
+          "invoice_number": true,
+          "invoice_date": true,
+          "supplier_name": true,
+          "customer_name": true,
+          "currency": true,
+          "subtotal": true,
+          "tax": true,
+          "total": true
+        },
+        {
+          "invoice_number": true,
+          "invoice_date": true,
+          "supplier_name": true,
+          "customer_name": true,
+          "currency": true,
+          "subtotal": true,
+          "tax": true,
+          "total": true
+        }
+      ],
+      "invoices_expected": 3,
+      "invoices_found": 3
+    },
+    "pdf_classic_1.pdf": {
+      "accepted": true,
+      "upload_error": null,
+      "category": "digital_pdf",
+      "expect": "success",
+      "outcome": "completed",
+      "error": null,
+      "pages": 1,
+      "seconds": 47.108,
+      "providers": [
+        "ollama"
+      ],
+      "issue_codes": [],
+      "expected_issues": [],
+      "review": [
+        "ok"
+      ],
+      "comparisons": [
+        {
+          "invoice_number": true,
+          "invoice_date": true,
+          "supplier_name": true,
+          "customer_name": true,
+          "currency": true,
+          "subtotal": true,
+          "tax": true,
+          "total": true,
+          "_lines_expected": 1,
+          "_lines_matched": 1,
+          "_lines_extra": 0,
+          "_lines_count_exact": true
+        }
+      ],
+      "invoices_expected": 1,
+      "invoices_found": 1
+    },
+    "pdf_classic_2.pdf": {
+      "accepted": true,
+      "upload_error": null,
+      "category": "digital_pdf",
+      "expect": "success",
+      "outcome": "completed",
+      "error": null,
+      "pages": 1,
+      "seconds": 60.442,
+      "providers": [
+        "ollama"
+      ],
+      "issue_codes": [],
+      "expected_issues": [],
+      "review": [
+        "ok"
+      ],
+      "comparisons": [
+        {
+          "invoice_number": true,
+          "invoice_date": true,
+          "supplier_name": true,
+          "customer_name": true,
+          "currency": true,
+          "subtotal": true,
+          "tax": true,
+          "total": true,
+          "_lines_expected": 5,
+          "_lines_matched": 5,
+          "_lines_extra": 0,
+          "_lines_count_exact": true
+        }
+      ],
+      "invoices_expected": 1,
+      "invoices_found": 1
+    },
+    "pdf_classic_3.pdf": {
+      "accepted": true,
+      "upload_error": null,
+      "category": "digital_pdf",
+      "expect": "success",
+      "outcome": "completed",
+      "error": null,
+      "pages": 1,
+      "seconds": 61.009,
+      "providers": [
+        "ollama"
+      ],
+      "issue_codes": [],
+      "expected_issues": [],
+      "review": [
+        "ok"
+      ],
+      "comparisons": [
+        {
+          "invoice_number": true,
+          "invoice_date": true,
+          "supplier_name": true,
+          "customer_name": true,
+          "currency": true,
+          "subtotal": true,
+          "tax": true,
+          "total": true,
+          "_lines_expected": 3,
+          "_lines_matched": 3,
+          "_lines_extra": 0,
+          "_lines_count_exact": true
+        }
+      ],
+      "invoices_expected": 1,
+      "invoices_found": 1
+    },
+    "pdf_line_math_error.pdf": {
+      "accepted": true,
+      "upload_error": null,
+      "category": "validation",
+      "expect": "success",
+      "outcome": "needs_review",
+      "error": null,
+      "pages": 1,
+      "seconds": 60.188,
+      "providers": [
+        "ollama"
+      ],
+      "issue_codes": [
+        "LINE_ITEM_MATH"
+      ],
+      "expected_issues": [
+        "LINE_ITEM_MATH"
+      ],
+      "review": [
+        "needs_review"
+      ],
+      "comparisons": [
+        {
+          "invoice_number": true,
+          "invoice_date": true,
+          "supplier_name": true,
+          "customer_name": true,
+          "currency": true,
+          "subtotal": true,
+          "tax": true,
+          "total": true,
+          "_lines_expected": 3,
+          "_lines_matched": 3,
+          "_lines_extra": 0,
+          "_lines_count_exact": true
+        }
+      ],
+      "invoices_expected": 1,
+      "invoices_found": 1
+    },
+    "pdf_minimal_1.pdf": {
+      "accepted": true,
+      "upload_error": null,
+      "category": "digital_pdf",
+      "expect": "success",
+      "outcome": "needs_review",
+      "error": null,
+      "pages": 1,
+      "seconds": 82.69,
+      "providers": [
+        "ollama"
+      ],
+      "issue_codes": [
+        "FILLED_BY_RULES",
+        "LOW_CONFIDENCE",
+        "UNGROUNDED_VALUE"
+      ],
+      "expected_issues": [],
+      "review": [
+        "needs_review"
+      ],
+      "comparisons": [
+        {
+          "invoice_number": true,
+          "invoice_date": true,
+          "supplier_name": true,
+          "customer_name": true,
+          "currency": true,
+          "subtotal": true,
+          "tax": true,
+          "total": true,
+          "_lines_expected": 7,
+          "_lines_matched": 7,
+          "_lines_extra": 0,
+          "_lines_count_exact": true
+        }
+      ],
+      "invoices_expected": 1,
+      "invoices_found": 1
+    },
+    "pdf_minimal_2.pdf": {
+      "accepted": true,
+      "upload_error": null,
+      "category": "digital_pdf",
+      "expect": "success",
+      "outcome": "completed",
+      "error": null,
+      "pages": 1,
+      "seconds": 50.27,
+      "providers": [
+        "ollama"
+      ],
+      "issue_codes": [],
+      "expected_issues": [],
+      "review": [
+        "ok"
+      ],
+      "comparisons": [
+        {
+          "invoice_number": true,
+          "invoice_date": true,
+          "supplier_name": true,
+          "customer_name": true,
+          "currency": true,
+          "subtotal": true,
+          "tax": true,
+          "total": true,
+          "_lines_expected": 3,
+          "_lines_matched": 3,
+          "_lines_extra": 0,
+          "_lines_count_exact": true
+        }
+      ],
+      "invoices_expected": 1,
+      "invoices_found": 1
+    },
+    "pdf_minimal_3.pdf": {
+      "accepted": true,
+      "upload_error": null,
+      "category": "digital_pdf",
+      "expect": "success",
+      "outcome": "needs_review",
+      "error": null,
+      "pages": 1,
+      "seconds": 63.915,
+      "providers": [
+        "ollama"
+      ],
+      "issue_codes": [
+        "FILLED_BY_RULES",
+        "LOW_CONFIDENCE",
+        "UNGROUNDED_VALUE"
+      ],
+      "expected_issues": [],
+      "review": [
+        "needs_review"
+      ],
+      "comparisons": [
+        {
+          "invoice_number": true,
+          "invoice_date": true,
+          "supplier_name": true,
+          "customer_name": true,
+          "currency": true,
+          "subtotal": true,
+          "tax": true,
+          "total": true,
+          "_lines_expected": 6,
+          "_lines_matched": 6,
+          "_lines_extra": 0,
+          "_lines_count_exact": true
+        }
+      ],
+      "invoices_expected": 1,
+      "invoices_found": 1
+    },
+    "pdf_missing_fields.pdf": {
+      "accepted": true,
+      "upload_error": null,
+      "category": "validation",
+      "expect": "success",
+      "outcome": "completed",
+      "error": null,
+      "pages": 1,
+      "seconds": 53.015,
+      "providers": [
+        "ollama"
+      ],
+      "issue_codes": [
+        "FILLED_BY_RULES",
+        "MISSING_FIELD"
+      ],
+      "expected_issues": [
+        "MISSING_FIELD"
+      ],
+      "review": [
+        "ok"
+      ],
+      "comparisons": [
+        {
+          "invoice_number": true,
+          "invoice_date": false,
+          "supplier_name": true,
+          "customer_name": true,
+          "currency": true,
+          "subtotal": true,
+          "tax": true,
+          "total": true,
+          "_lines_expected": 4,
+          "_lines_matched": 4,
+          "_lines_extra": 0,
+          "_lines_count_exact": true
+        }
+      ],
+      "invoices_expected": 1,
+      "invoices_found": 1
+    },
+    "pdf_multipage_34_items.pdf": {
+      "accepted": true,
+      "upload_error": null,
+      "category": "multipage_pdf",
+      "expect": "success",
+      "outcome": "completed",
+      "error": null,
+      "pages": 2,
+      "seconds": 242.44,
+      "providers": [
+        "heuristic"
+      ],
+      "issue_codes": [
+        "AI_UNAVAILABLE"
+      ],
+      "expected_issues": [],
+      "review": [
+        "ok"
+      ],
+      "comparisons": [
+        {
+          "invoice_number": true,
+          "invoice_date": true,
+          "supplier_name": true,
+          "customer_name": true,
+          "currency": true,
+          "subtotal": true,
+          "tax": true,
+          "total": true,
+          "_lines_expected": 34,
+          "_lines_matched": 34,
+          "_lines_extra": 0,
+          "_lines_count_exact": true
+        }
+      ],
+      "invoices_expected": 1,
+      "invoices_found": 1
+    },
+    "pdf_receipt_1.pdf": {
+      "accepted": true,
+      "upload_error": null,
+      "category": "digital_pdf",
+      "expect": "success",
+      "outcome": "completed",
+      "error": null,
+      "pages": 1,
+      "seconds": 0.085,
+      "providers": [
+        "heuristic"
+      ],
+      "issue_codes": [
+        "AI_UNAVAILABLE"
+      ],
+      "expected_issues": [],
+      "review": [
+        "ok"
+      ],
+      "comparisons": [
+        {
+          "invoice_number": true,
+          "invoice_date": true,
+          "supplier_name": true,
+          "customer_name": true,
+          "currency": true,
+          "subtotal": true,
+          "tax": true,
+          "total": true,
+          "_lines_expected": 7,
+          "_lines_matched": 7,
+          "_lines_extra": 0,
+          "_lines_count_exact": true
+        }
+      ],
+      "invoices_expected": 1,
+      "invoices_found": 1
+    },
+    "pdf_receipt_2.pdf": {
+      "accepted": true,
+      "upload_error": null,
+      "category": "digital_pdf",
+      "expect": "success",
+      "outcome": "completed",
+      "error": null,
+      "pages": 1,
+      "seconds": 0.066,
+      "providers": [
+        "heuristic"
+      ],
+      "issue_codes": [
+        "AI_UNAVAILABLE"
+      ],
+      "expected_issues": [],
+      "review": [
+        "ok"
+      ],
+      "comparisons": [
+        {
+          "invoice_number": true,
+          "invoice_date": true,
+          "supplier_name": true,
+          "customer_name": true,
+          "currency": true,
+          "subtotal": true,
+          "tax": true,
+          "total": true,
+          "_lines_expected": 7,
+          "_lines_matched": 7,
+          "_lines_extra": 0,
+          "_lines_count_exact": true
+        }
+      ],
+      "invoices_expected": 1,
+      "invoices_found": 1
+    },
+    "pdf_receipt_3.pdf": {
+      "accepted": true,
+      "upload_error": null,
+      "category": "digital_pdf",
+      "expect": "success",
+      "outcome": "completed",
+      "error": null,
+      "pages": 1,
+      "seconds": 0.046,
+      "providers": [
+        "heuristic"
+      ],
+      "issue_codes": [
+        "AI_UNAVAILABLE"
+      ],
+      "expected_issues": [],
+      "review": [
+        "ok"
+      ],
+      "comparisons": [
+        {
+          "invoice_number": true,
+          "invoice_date": true,
+          "supplier_name": true,
+          "customer_name": true,
+          "currency": true,
+          "subtotal": true,
+          "tax": true,
+          "total": true,
+          "_lines_expected": 5,
+          "_lines_matched": 5,
+          "_lines_extra": 0,
+          "_lines_count_exact": true
+        }
+      ],
+      "invoices_expected": 1,
+      "invoices_found": 1
+    },
+    "pdf_three_invoices.pdf": {
+      "accepted": true,
+      "upload_error": null,
+      "category": "multi_invoice_pdf",
+      "expect": "success",
+      "outcome": "completed",
+      "error": null,
+      "pages": 3,
+      "seconds": 0.066,
+      "providers": [
+        "heuristic"
+      ],
+      "issue_codes": [
+        "AI_UNAVAILABLE"
+      ],
+      "expected_issues": [],
+      "review": [
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "comparisons": [
+        {
+          "invoice_number": true,
+          "invoice_date": true,
+          "supplier_name": true,
+          "customer_name": true,
+          "currency": true,
+          "subtotal": true,
+          "tax": true,
+          "total": true,
+          "_lines_expected": 4,
+          "_lines_matched": 4,
+          "_lines_extra": 0,
+          "_lines_count_exact": true
+        },
+        {
+          "invoice_number": true,
+          "invoice_date": true,
+          "supplier_name": true,
+          "customer_name": true,
+          "currency": true,
+          "subtotal": true,
+          "tax": true,
+          "total": true,
+          "_lines_expected": 7,
+          "_lines_matched": 7,
+          "_lines_extra": 0,
+          "_lines_count_exact": true
+        },
+        {
+          "invoice_number": true,
+          "invoice_date": true,
+          "supplier_name": true,
+          "customer_name": true,
+          "currency": true,
+          "subtotal": true,
+          "tax": true,
+          "total": true,
+          "_lines_expected": 3,
+          "_lines_matched": 3,
+          "_lines_extra": 0,
+          "_lines_count_exact": true
+        }
+      ],
+      "invoices_expected": 3,
+      "invoices_found": 3
+    },
+    "pdf_twocol_1.pdf": {
+      "accepted": true,
+      "upload_error": null,
+      "category": "digital_pdf",
+      "expect": "success",
+      "outcome": "completed",
+      "error": null,
+      "pages": 1,
+      "seconds": 0.053,
+      "providers": [
+        "heuristic"
+      ],
+      "issue_codes": [
+        "AI_UNAVAILABLE"
+      ],
+      "expected_issues": [],
+      "review": [
+        "ok"
+      ],
+      "comparisons": [
+        {
+          "invoice_number": true,
+          "invoice_date": true,
+          "supplier_name": true,
+          "customer_name": true,
+          "currency": true,
+          "subtotal": true,
+          "tax": true,
+          "total": true,
+          "_lines_expected": 4,
+          "_lines_matched": 4,
+          "_lines_extra": 0,
+          "_lines_count_exact": true
+        }
+      ],
+      "invoices_expected": 1,
+      "invoices_found": 1
+    },
+    "pdf_twocol_2.pdf": {
+      "accepted": true,
+      "upload_error": null,
+      "category": "digital_pdf",
+      "expect": "success",
+      "outcome": "completed",
+      "error": null,
+      "pages": 1,
+      "seconds": 0.026,
+      "providers": [
+        "heuristic"
+      ],
+      "issue_codes": [
+        "AI_UNAVAILABLE"
+      ],
+      "expected_issues": [],
+      "review": [
+        "ok"
+      ],
+      "comparisons": [
+        {
+          "invoice_number": true,
+          "invoice_date": true,
+          "supplier_name": true,
+          "customer_name": true,
+          "currency": true,
+          "subtotal": true,
+          "tax": true,
+          "total": true,
+          "_lines_expected": 4,
+          "_lines_matched": 4,
+          "_lines_extra": 0,
+          "_lines_count_exact": true
+        }
+      ],
+      "invoices_expected": 1,
+      "invoices_found": 1
+    },
+    "pdf_twocol_3.pdf": {
+      "accepted": true,
+      "upload_error": null,
+      "category": "digital_pdf",
+      "expect": "success",
+      "outcome": "completed",
+      "error": null,
+      "pages": 1,
+      "seconds": 0.029,
+      "providers": [
+        "heuristic"
+      ],
+      "issue_codes": [
+        "AI_UNAVAILABLE"
+      ],
+      "expected_issues": [],
+      "review": [
+        "ok"
+      ],
+      "comparisons": [
+        {
+          "invoice_number": true,
+          "invoice_date": true,
+          "supplier_name": true,
+          "customer_name": true,
+          "currency": true,
+          "subtotal": true,
+          "tax": true,
+          "total": true,
+          "_lines_expected": 6,
+          "_lines_matched": 6,
+          "_lines_extra": 0,
+          "_lines_count_exact": true
+        }
+      ],
+      "invoices_expected": 1,
+      "invoices_found": 1
+    },
+    "pdf_wrong_total.pdf": {
+      "accepted": true,
+      "upload_error": null,
+      "category": "validation",
+      "expect": "success",
+      "outcome": "needs_review",
+      "error": null,
+      "pages": 1,
+      "seconds": 0.026,
+      "providers": [
+        "heuristic"
+      ],
+      "issue_codes": [
+        "AI_UNAVAILABLE",
+        "TOTAL_MISMATCH"
+      ],
+      "expected_issues": [
+        "TOTAL_MISMATCH"
+      ],
+      "review": [
+        "needs_review"
+      ],
+      "comparisons": [
+        {
+          "invoice_number": true,
+          "invoice_date": true,
+          "supplier_name": true,
+          "customer_name": true,
+          "currency": true,
+          "subtotal": true,
+          "tax": true,
+          "total": true,
+          "_lines_expected": 5,
+          "_lines_matched": 5,
+          "_lines_extra": 0,
+          "_lines_count_exact": true
+        }
+      ],
+      "invoices_expected": 1,
+      "invoices_found": 1
+    },
+    "register_2026.xlsx": {
+      "accepted": true,
+      "upload_error": null,
+      "category": "spreadsheet_register",
+      "expect": "success",
+      "outcome": "needs_review",
+      "error": null,
+      "pages": 3,
+      "seconds": 0.199,
+      "providers": [
+        "structured"
+      ],
+      "issue_codes": [
+        "TOTAL_MISMATCH"
+      ],
+      "expected_issues": [
+        "TOTAL_MISMATCH"
+      ],
+      "review": [
+        "ok",
+        "needs_review",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "comparisons": [
+        {
+          "invoice_number": true,
+          "invoice_date": true,
+          "supplier_name": true,
+          "customer_name": true,
+          "currency": true,
+          "subtotal": true,
+          "tax": true,
+          "total": true,
+          "_lines_expected": 1,
+          "_lines_matched": 1,
+          "_lines_extra": 0,
+          "_lines_count_exact": true
+        },
+        {
+          "invoice_number": true,
+          "invoice_date": true,
+          "supplier_name": true,
+          "customer_name": true,
+          "currency": true,
+          "subtotal": true,
+          "tax": true,
+          "total": true,
+          "_lines_expected": 5,
+          "_lines_matched": 5,
+          "_lines_extra": 0,
+          "_lines_count_exact": true
+        },
+        {
+          "invoice_number": true,
+          "invoice_date": true,
+          "supplier_name": true,
+          "customer_name": true,
+          "currency": true,
+          "subtotal": true,
+          "tax": true,
+          "total": true,
+          "_lines_expected": 3,
+          "_lines_matched": 3,
+          "_lines_extra": 0,
+          "_lines_count_exact": true
+        },
+        {
+          "invoice_number": true,
+          "invoice_date": true,
+          "supplier_name": true,
+          "customer_name": true,
+          "currency": true,
+          "subtotal": true,
+          "tax": true,
+          "total": true,
+          "_lines_expected": 4,
+          "_lines_matched": 4,
+          "_lines_extra": 0,
+          "_lines_count_exact": true
+        },
+        {
+          "invoice_number": true,
+          "invoice_date": true,
+          "supplier_name": true,
+          "customer_name": true,
+          "currency": true,
+          "subtotal": true,
+          "tax": true,
+          "total": true,
+          "_lines_expected": 4,
+          "_lines_matched": 4,
+          "_lines_extra": 0,
+          "_lines_count_exact": true
+        },
+        {
+          "invoice_number": true,
+          "invoice_date": true,
+          "supplier_name": true,
+          "customer_name": true,
+          "currency": true,
+          "subtotal": true,
+          "tax": true,
+          "total": true,
+          "_lines_expected": 6,
+          "_lines_matched": 6,
+          "_lines_extra": 0,
+          "_lines_count_exact": true
+        },
+        {
+          "invoice_number": true,
+          "invoice_date": true,
+          "supplier_name": true,
+          "customer_name": true,
+          "currency": true,
+          "subtotal": true,
+          "tax": true,
+          "total": true,
+          "_lines_expected": 5,
+          "_lines_matched": 5,
+          "_lines_extra": 0,
+          "_lines_count_exact": true
+        }
+      ],
+      "invoices_expected": 7,
+      "invoices_found": 7
+    },
+    "scan_classic_1.pdf": {
+      "accepted": true,
+      "upload_error": null,
+      "category": "scanned_pdf",
+      "expect": "success",
+      "outcome": "completed",
+      "error": null,
+      "pages": 1,
+      "seconds": 4.876,
+      "providers": [
+        "heuristic"
+      ],
+      "issue_codes": [
+        "AI_UNAVAILABLE"
+      ],
+      "expected_issues": [],
+      "review": [
+        "ok"
+      ],
+      "comparisons": [
+        {
+          "invoice_number": true,
+          "invoice_date": true,
+          "supplier_name": true,
+          "customer_name": true,
+          "currency": true,
+          "subtotal": true,
+          "tax": true,
+          "total": true,
+          "_lines_expected": 1,
+          "_lines_matched": 1,
+          "_lines_extra": 0,
+          "_lines_count_exact": true
+        }
+      ],
+      "invoices_expected": 1,
+      "invoices_found": 1
+    },
+    "scan_minimal_2.pdf": {
+      "accepted": true,
+      "upload_error": null,
+      "category": "scanned_pdf",
+      "expect": "success",
+      "outcome": "completed",
+      "error": null,
+      "pages": 1,
+      "seconds": 5.504,
+      "providers": [
+        "heuristic"
+      ],
+      "issue_codes": [
+        "AI_UNAVAILABLE"
+      ],
+      "expected_issues": [],
+      "review": [
+        "ok"
+      ],
+      "comparisons": [
+        {
+          "invoice_number": true,
+          "invoice_date": true,
+          "supplier_name": true,
+          "customer_name": true,
+          "currency": true,
+          "subtotal": true,
+          "tax": true,
+          "total": true,
+          "_lines_expected": 6,
+          "_lines_matched": 6,
+          "_lines_extra": 0,
+          "_lines_count_exact": true
+        }
+      ],
+      "invoices_expected": 1,
+      "invoices_found": 1
+    },
+    "scan_twocol_3.pdf": {
+      "accepted": true,
+      "upload_error": null,
+      "category": "scanned_pdf",
+      "expect": "success",
+      "outcome": "completed",
+      "error": null,
+      "pages": 1,
+      "seconds": 4.155,
+      "providers": [
+        "heuristic"
+      ],
+      "issue_codes": [
+        "AI_UNAVAILABLE"
+      ],
+      "expected_issues": [],
+      "review": [
+        "ok"
+      ],
+      "comparisons": [
+        {
+          "invoice_number": true,
+          "invoice_date": true,
+          "supplier_name": true,
+          "customer_name": true,
+          "currency": true,
+          "subtotal": true,
+          "tax": true,
+          "total": true,
+          "_lines_expected": 2,
+          "_lines_matched": 2,
+          "_lines_extra": 0,
+          "_lines_count_exact": true
+        }
+      ],
+      "invoices_expected": 1,
+      "invoices_found": 1
+    },
+    "pdf_duplicate_of_classic_1.pdf": {
+      "accepted": true,
+      "upload_error": null,
+      "category": "validation",
+      "expect": "success",
+      "outcome": "needs_review",
+      "error": null,
+      "pages": 1,
+      "seconds": 0.028,
+      "providers": [
+        "heuristic"
+      ],
+      "issue_codes": [
+        "AI_UNAVAILABLE",
+        "DUPLICATE_INVOICE"
+      ],
+      "expected_issues": [
+        "DUPLICATE_INVOICE"
+      ],
+      "review": [
+        "needs_review"
+      ],
+      "comparisons": [
+        {
+          "invoice_number": true,
+          "invoice_date": true,
+          "supplier_name": true,
+          "customer_name": true,
+          "currency": true,
+          "subtotal": true,
+          "tax": true,
+          "total": true,
+          "_lines_expected": 1,
+          "_lines_matched": 1,
+          "_lines_extra": 0,
+          "_lines_count_exact": true
+        }
+      ],
+      "invoices_expected": 1,
+      "invoices_found": 1
+    }
+  },
+  "crosscheck": {
+    "matched_pairs": 13,
+    "mismatch_invoices": [
+      "INV-2026-0114"
+    ],
+    "expected_mismatch_invoices": [
+      "INV-2026-0114"
+    ]
+  },
+  "wall_seconds": 1326.2,
+  "summary": {
+    "documents": 35,
+    "expected_success": 30,
+    "success_rate": 1.0,
+    "failure_rate": 0.0,
+    "bad_files": 5,
+    "bad_files_correctly_failed_or_rejected": 5,
+    "field_accuracy_overall": 0.9855,
+    "field_accuracy": {
+      "invoice_number": 1.0,
+      "invoice_date": 0.9767,
+      "supplier_name": 0.9767,
+      "customer_name": 0.9767,
+      "currency": 0.9767,
+      "subtotal": 0.9767,
+      "tax": 1.0,
+      "total": 1.0
+    },
+    "field_accuracy_by_category": {
+      "digital_pdf": 1.0,
+      "image": 1.0,
+      "image_poor": 0.5,
+      "multi_invoice_pdf": 1.0,
+      "multipage_pdf": 1.0,
+      "scanned_pdf": 1.0,
+      "spreadsheet_form": 1.0,
+      "spreadsheet_register": 1.0,
+      "tiff_multipage": 1.0,
+      "validation": 0.9688
+    },
+    "invoices_expected": 43,
+    "invoices_found_by_number": 43,
+    "line_items_expected": 179,
+    "line_item_recall": 0.9777,
+    "line_items_extra": 8,
+    "expected_issues": 5,
+    "expected_issues_detected": 5,
+    "clean_docs": 25,
+    "clean_docs_flagged_for_review": 6,
+    "clean_docs_flagged_names": [
+      "image_classic_1.png",
+      "image_classic_3.jpg",
+      "image_minimal_4_poor.jpg",
+      "image_multipage.tiff",
+      "pdf_minimal_1.pdf",
+      "pdf_minimal_3.pdf"
+    ],
+    "seconds_per_doc_mean": 44.119,
+    "seconds_per_doc_median": 26.306,
+    "seconds_per_doc_max": 242.44,
+    "seconds_by_category_mean": {
+      "digital_pdf": 30.478,
+      "image": 60.679,
+      "image_poor": 137.051,
+      "multi_invoice_pdf": 0.066,
+      "multipage_pdf": 242.44,
+      "scanned_pdf": 4.845,
+      "spreadsheet_form": 64.026,
+      "spreadsheet_register": 2.794,
+      "tiff_multipage": 196.042,
+      "validation": 28.314
+    },
+    "providers": {
+      "ollama": 14,
+      "structured": 3,
+      "heuristic": 13
+    },
+    "crosscheck_expected_mismatches_found": true,
+    "crosscheck_false_mismatches": []
+  }
+}

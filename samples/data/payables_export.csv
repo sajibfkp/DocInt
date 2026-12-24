@@ -1,0 +1,4 @@
+Invoice #;Date;Vendor;Client;Net;VAT;Gross;Currency
+BH2026-170;2026-05-17;Orion Facility Services;Wide World Importers;7800,98;1560,20;9361,18;USD
+BH2026-177;2026-08-15;Blue Harbor Logistics GmbH;Fabrikam Manufacturing;2900,56;145,03;3045,59;USD
+BH2026-184;2026-01-21;Northwind Traders Ltd;Wide World Importers;6436,59;482,74;6919,33;USD

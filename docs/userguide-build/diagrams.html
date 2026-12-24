@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>DocInt diagrams</title>
+<style>
+  body { font-family: "Segoe UI", Arial, sans-serif; margin: 0; background: #fff; color: #1f2328; }
+  .fig { width: 1200px; padding: 28px 32px; box-sizing: border-box; }
+  h2 { font-size: 20px; margin: 0 0 18px; font-weight: 600; }
+  .row { display: flex; align-items: stretch; gap: 0; }
+  .box { flex: 1; border: 1.5px solid #c9d1d9; border-radius: 10px; padding: 12px 12px; background: #f6f8fa; }
+  .box b { display: block; font-size: 15px; margin-bottom: 4px; }
+  .box span { font-size: 12.5px; color: #57606a; line-height: 1.35; display: block; }
+  .box.accent { background: #eef4ff; border-color: #8fb3ff; }
+  .box.store { background: #f1f8f2; border-color: #8cc79a; }
+  .arrow { width: 28px; display: flex; align-items: center; justify-content: center; color: #8c959f; font-size: 22px; }
+  .down { text-align: right; padding-right: 135px; color: #8c959f; font-size: 22px; margin: 6px 0; }
+  .box b .num { display: inline-block; color: #fff !important; margin-bottom: 0; width: 20px; height: 20px; border-radius: 10px; background: #1f6feb; color: #fff;
+         font-size: 12px; text-align: center; line-height: 20px; margin-right: 6px; font-weight: 600; }
+  .chain { display: flex; gap: 0; align-items: center; }
+  .chain .box { flex: 1; }
+  .note { font-size: 12.5px; color: #57606a; margin-top: 14px; }
+  .legend { display: flex; gap: 18px; font-size: 12.5px; color: #57606a; margin-top: 14px; }
+  .sw { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; border: 1.5px solid; }
+</style></head>
+<body>
+<div class="fig" id="pipeline">
+  <h2>How a document moves through DocInt</h2>
+  <div class="row">
+    <div class="box"><b><span class="num">1</span>Upload</b><span>UI or POST /api/documents. Type checked from file bytes, size limit, SHA-256 for duplicate files.</span></div>
+    <div class="arrow">→</div>
+    <div class="box store"><b><span class="num">2</span>Queue</b><span>Job stored in PostgreSQL. Background workers claim it (SKIP LOCKED). Retries with back-off.</span></div>
+    <div class="arrow">→</div>
+    <div class="box"><b><span class="num">3</span>Read</b><span>PDF text layer; scanned pages and images go to OCR; every Excel/CSV sheet is parsed.</span></div>
+    <div class="arrow">→</div>
+    <div class="box accent"><b><span class="num">4</span>Extract</b><span>AI chain returns invoice fields + line items as JSON with a confidence per field.</span></div>
+  </div>
+  <div class="down">↓</div>
+  <div class="row">
+    <div class="box"><b><span class="num">8</span>Use</b><span>Dashboard, review queue, keyword / semantic search, cross-check, manual corrections, REST API.</span></div>
+    <div class="arrow">←</div>
+    <div class="box store"><b><span class="num">7</span>Store &amp; index</b><span>Invoices, lines, issues and page text saved; text chunks embedded (pgvector) for semantic search.</span></div>
+    <div class="arrow">←</div>
+    <div class="box"><b><span class="num">6</span>Validate</b><span>Missing fields, maths (lines, subtotal, tax, total), dates, currency, duplicates, low confidence.</span></div>
+    <div class="arrow">←</div>
+    <div class="box accent"><b><span class="num">5</span>Grounding check</b><span>Every AI value must appear in the document text. Invented values are discarded and flagged.</span></div>
+  </div>
+  <div class="legend">
+    <span><i class="sw" style="background:#f6f8fa;border-color:#c9d1d9"></i>Processing step</span>
+    <span><i class="sw" style="background:#eef4ff;border-color:#8fb3ff"></i>AI step</span>
+    <span><i class="sw" style="background:#f1f8f2;border-color:#8cc79a"></i>PostgreSQL</span>
+  </div>
+</div>
+
+<div class="fig" id="fallback">
+  <h2>AI provider fallback chain</h2>
+  <div class="chain">
+    <div class="box accent"><b>1 · Cloud LLM</b><span>OpenAI or Anthropic, chosen in config/appsettings.json. Used only when Llm.ApiKey is set.</span></div>
+    <div class="arrow">→</div>
+    <div class="box accent"><b>2 · Local Ollama</b><span>llama3.2:3b for extraction, nomic-embed-text for search. Used when there is no key or the cloud call fails.</span></div>
+    <div class="arrow">→</div>
+    <div class="box"><b>3 · Rule-based extractor</b><span>Regex and layout rules, no network. Used when no AI answers or a model returns invalid JSON.</span></div>
+  </div>
+  <div class="note">A provider that fails is skipped for Llm.CircuitBreakSeconds (default 120 s), so a large batch does not wait on a dead service for every invoice. Spreadsheet registers skip the chain: their columns are mapped directly.</div>
+</div>
+</body></html>

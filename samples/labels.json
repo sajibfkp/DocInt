@@ -1,0 +1,1871 @@
+{
+  "generated": "2026-12-24",
+  "seed": 2026,
+  "files": {
+    "pdf_classic_1.pdf": {
+      "type": "pdf",
+      "category": "digital_pdf",
+      "expect": "success",
+      "invoices": [
+        {
+          "invoice_number": "INV-2026-0107",
+          "invoice_date": "2026-04-20",
+          "supplier_name": "Orion Facility Services",
+          "customer_name": "Proseware Analytics",
+          "currency": "USD",
+          "subtotal": "175.32",
+          "tax": "8.77",
+          "total": "184.09",
+          "line_items": [
+            {
+              "description": "Catering lunch package",
+              "quantity": "9",
+              "unit_price": "19.48",
+              "amount": "175.32"
+            }
+          ]
+        }
+      ],
+      "expect_issues": []
+    },
+    "pdf_classic_2.pdf": {
+      "type": "pdf",
+      "category": "digital_pdf",
+      "expect": "success",
+      "invoices": [
+        {
+          "invoice_number": "INV-2026-0114",
+          "invoice_date": "2026-11-11",
+          "supplier_name": "Sunrise Office Solutions LLC",
+          "customer_name": "Wide World Importers",
+          "currency": "USD",
+          "subtotal": "2457.21",
+          "tax": "368.58",
+          "total": "2825.79",
+          "line_items": [
+            {
+              "description": "Monitor 27 inch",
+              "quantity": "8",
+              "unit_price": "238.62",
+              "amount": "1908.96"
+            },
+            {
+              "description": "Printed brochures (100)",
+              "quantity": "1",
+              "unit_price": "48.22",
+              "amount": "48.22"
+            },
+            {
+              "description": "USB-C docking station",
+              "quantity": "2",
+              "unit_price": "117.06",
+              "amount": "234.12"
+            },
+            {
+              "description": "Wireless keyboard",
+              "quantity": "2",
+              "unit_price": "56.83",
+              "amount": "113.66"
+            },
+            {
+              "description": "Cleaning service visit",
+              "quantity": "1",
+              "unit_price": "152.25",
+              "amount": "152.25"
+            }
+          ]
+        }
+      ],
+      "expect_issues": []
+    },
+    "pdf_classic_3.pdf": {
+      "type": "pdf",
+      "category": "digital_pdf",
+      "expect": "success",
+      "invoices": [
+        {
+          "invoice_number": "INV-2026-0121",
+          "invoice_date": "2026-09-18",
+          "supplier_name": "Delta Electronics Pvt Ltd",
+          "customer_name": "Tailspin Toys Ltd",
+          "currency": "USD",
+          "subtotal": "556.85",
+          "tax": "27.84",
+          "total": "584.69",
+          "line_items": [
+            {
+              "description": "Catering lunch package",
+              "quantity": "7",
+              "unit_price": "24.27",
+              "amount": "169.89"
+            },
+            {
+              "description": "Pallet storage per week",
+              "quantity": "9",
+              "unit_price": "38.12",
+              "amount": "343.08"
+            },
+            {
+              "description": "Safety gloves (pack of 12)",
+              "quantity": "2",
+              "unit_price": "21.94",
+              "amount": "43.88"
+            }
+          ]
+        }
+      ],
+      "expect_issues": []
+    },
+    "pdf_twocol_1.pdf": {
+      "type": "pdf",
+      "category": "digital_pdf",
+      "expect": "success",
+      "invoices": [
+        {
+          "invoice_number": "NW/26/0128",
+          "invoice_date": "2026-10-16",
+          "supplier_name": "Maple Leaf Printing Corp",
+          "customer_name": "Proseware Analytics",
+          "currency": "EUR",
+          "subtotal": "2493.86",
+          "tax": "374.08",
+          "total": "2867.94",
+          "line_items": [
+            {
+              "description": "Laser toner cartridge",
+              "quantity": "10",
+              "unit_price": "95.62",
+              "amount": "956.20"
+            },
+            {
+              "description": "Software licence (annual)",
+              "quantity": "1",
+              "unit_price": "582.45",
+              "amount": "582.45"
+            },
+            {
+              "description": "USB-C docking station",
+              "quantity": "6",
+              "unit_price": "145.54",
+              "amount": "873.24"
+            },
+            {
+              "description": "Safety gloves (pack of 12)",
+              "quantity": "7",
+              "unit_price": "11.71",
+              "amount": "81.97"
+            }
+          ]
+        }
+      ],
+      "expect_issues": []
+    },
+    "pdf_twocol_2.pdf": {
+      "type": "pdf",
+      "category": "digital_pdf",
+      "expect": "success",
+      "invoices": [
+        {
+          "invoice_number": "NW/26/0135",
+          "invoice_date": "2026-10-14",
+          "supplier_name": "Blue Harbor Logistics GmbH",
+          "customer_name": "Proseware Analytics",
+          "currency": "EUR",
+          "subtotal": "4409.30",
+          "tax": "220.47",
+          "total": "4629.77",
+          "line_items": [
+            {
+              "description": "Monitor 27 inch",
+              "quantity": "8",
+              "unit_price": "290.46",
+              "amount": "2323.68"
+            },
+            {
+              "description": "Safety gloves (pack of 12)",
+              "quantity": "9",
+              "unit_price": "18.59",
+              "amount": "167.31"
+            },
+            {
+              "description": "Printed brochures (100)",
+              "quantity": "7",
+              "unit_price": "113.51",
+              "amount": "794.57"
+            },
+            {
+              "description": "Cleaning service visit",
+              "quantity": "9",
+              "unit_price": "124.86",
+              "amount": "1123.74"
+            }
+          ]
+        }
+      ],
+      "expect_issues": []
+    },
+    "pdf_twocol_3.pdf": {
+      "type": "pdf",
+      "category": "digital_pdf",
+      "expect": "success",
+      "invoices": [
+        {
+          "invoice_number": "NW/26/0142",
+          "invoice_date": "2026-09-28",
+          "supplier_name": "Delta Electronics Pvt Ltd",
+          "customer_name": "Litware Consulting",
+          "currency": "EUR",
+          "subtotal": "8673.26",
+          "tax": "867.33",
+          "total": "9540.59",
+          "line_items": [
+            {
+              "description": "Monitor 27 inch",
+              "quantity": "8",
+              "unit_price": "206.66",
+              "amount": "1653.28"
+            },
+            {
+              "description": "Software licence (annual)",
+              "quantity": "8",
+              "unit_price": "399.05",
+              "amount": "3192.40"
+            },
+            {
+              "description": "A4 copy paper (box)",
+              "quantity": "2",
+              "unit_price": "43.66",
+              "amount": "87.32"
+            },
+            {
+              "description": "USB-C docking station",
+              "quantity": "12",
+              "unit_price": "144.84",
+              "amount": "1738.08"
+            },
+            {
+              "description": "Cleaning service visit",
+              "quantity": "11",
+              "unit_price": "116.90",
+              "amount": "1285.90"
+            },
+            {
+              "description": "Delivery and handling",
+              "quantity": "12",
+              "unit_price": "59.69",
+              "amount": "716.28"
+            }
+          ]
+        }
+      ],
+      "expect_issues": []
+    },
+    "pdf_minimal_1.pdf": {
+      "type": "pdf",
+      "category": "digital_pdf",
+      "expect": "success",
+      "invoices": [
+        {
+          "invoice_number": "AC-000149",
+          "invoice_date": "2026-07-18",
+          "supplier_name": "Northwind Traders Ltd",
+          "customer_name": "Proseware Analytics",
+          "currency": "GBP",
+          "subtotal": "12529.75",
+          "tax": "1879.46",
+          "total": "14409.21",
+          "line_items": [
+            {
+              "description": "Pallet storage per week",
+              "quantity": "1",
+              "unit_price": "18.13",
+              "amount": "18.13"
+            },
+            {
+              "description": "Delivery and handling",
+              "quantity": "11",
+              "unit_price": "87.25",
+              "amount": "959.75"
+            },
+            {
+              "description": "Printed brochures (100)",
+              "quantity": "10",
+              "unit_price": "110.07",
+              "amount": "1100.70"
+            },
+            {
+              "description": "Network switch 24-port",
+              "quantity": "9",
+              "unit_price": "470.81",
+              "amount": "4237.29"
+            },
+            {
+              "description": "Consulting hours",
+              "quantity": "6",
+              "unit_price": "92.74",
+              "amount": "556.44"
+            },
+            {
+              "description": "Software licence (annual)",
+              "quantity": "5",
+              "unit_price": "735.44",
+              "amount": "3677.20"
+            },
+            {
+              "description": "Office chair ergonomic",
+              "quantity": "8",
+              "unit_price": "247.53",
+              "amount": "1980.24"
+            }
+          ]
+        }
+      ],
+      "expect_issues": []
+    },
+    "pdf_minimal_2.pdf": {
+      "type": "pdf",
+      "category": "digital_pdf",
+      "expect": "success",
+      "invoices": [
+        {
+          "invoice_number": "AC-000156",
+          "invoice_date": "2026-07-27",
+          "supplier_name": "Maple Leaf Printing Corp",
+          "customer_name": "Contoso Retail Group",
+          "currency": "GBP",
+          "subtotal": "915.09",
+          "tax": "68.63",
+          "total": "983.72",
+          "line_items": [
+            {
+              "description": "Catering lunch package",
+              "quantity": "2",
+              "unit_price": "17.97",
+              "amount": "35.94"
+            },
+            {
+              "description": "Wireless keyboard",
+              "quantity": "12",
+              "unit_price": "62.20",
+              "amount": "746.40"
+            },
+            {
+              "description": "Safety gloves (pack of 12)",
+              "quantity": "5",
+              "unit_price": "26.55",
+              "amount": "132.75"
+            }
+          ]
+        }
+      ],
+      "expect_issues": []
+    },
+    "pdf_minimal_3.pdf": {
+      "type": "pdf",
+      "category": "digital_pdf",
+      "expect": "success",
+      "invoices": [
+        {
+          "invoice_number": "AC-000163",
+          "invoice_date": "2026-10-02",
+          "supplier_name": "Delta Electronics Pvt Ltd",
+          "customer_name": "Adventure Works Cycles",
+          "currency": "GBP",
+          "subtotal": "2091.35",
+          "tax": "104.57",
+          "total": "2195.92",
+          "line_items": [
+            {
+              "description": "Consulting hours",
+              "quantity": "3",
+              "unit_price": "133.62",
+              "amount": "400.86"
+            },
+            {
+              "description": "Wireless keyboard",
+              "quantity": "1",
+              "unit_price": "27.55",
+              "amount": "27.55"
+            },
+            {
+              "description": "Catering lunch package",
+              "quantity": "1",
+              "unit_price": "18.24",
+              "amount": "18.24"
+            },
+            {
+              "description": "A4 copy paper (box)",
+              "quantity": "10",
+              "unit_price": "40.38",
+              "amount": "403.80"
+            },
+            {
+              "description": "Network switch 24-port",
+              "quantity": "2",
+              "unit_price": "549.85",
+              "amount": "1099.70"
+            },
+            {
+              "description": "Delivery and handling",
+              "quantity": "4",
+              "unit_price": "35.30",
+              "amount": "141.20"
+            }
+          ]
+        }
+      ],
+      "expect_issues": []
+    },
+    "pdf_receipt_1.pdf": {
+      "type": "pdf",
+      "category": "digital_pdf",
+      "expect": "success",
+      "invoices": [
+        {
+          "invoice_number": "BH2026-170",
+          "invoice_date": "2026-05-17",
+          "supplier_name": "Orion Facility Services",
+          "customer_name": "Wide World Importers",
+          "currency": "USD",
+          "subtotal": "7800.98",
+          "tax": "1560.20",
+          "total": "9361.18",
+          "line_items": [
+            {
+              "description": "Software licence (annual)",
+              "quantity": "12",
+              "unit_price": "275.76",
+              "amount": "3309.12"
+            },
+            {
+              "description": "Catering lunch package",
+              "quantity": "9",
+              "unit_price": "13.56",
+              "amount": "122.04"
+            },
+            {
+              "description": "Laser toner cartridge",
+              "quantity": "8",
+              "unit_price": "66.49",
+              "amount": "531.92"
+            },
+            {
+              "description": "Office chair ergonomic",
+              "quantity": "10",
+              "unit_price": "245.38",
+              "amount": "2453.80"
+            },
+            {
+              "description": "Printed brochures (100)",
+              "quantity": "5",
+              "unit_price": "48.83",
+              "amount": "244.15"
+            },
+            {
+              "description": "Cleaning service visit",
+              "quantity": "7",
+              "unit_price": "149.53",
+              "amount": "1046.71"
+            },
+            {
+              "description": "Wireless keyboard",
+              "quantity": "3",
+              "unit_price": "31.08",
+              "amount": "93.24"
+            }
+          ]
+        }
+      ],
+      "expect_issues": []
+    },
+    "pdf_receipt_2.pdf": {
+      "type": "pdf",
+      "category": "digital_pdf",
+      "expect": "success",
+      "invoices": [
+        {
+          "invoice_number": "BH2026-177",
+          "invoice_date": "2026-08-15",
+          "supplier_name": "Blue Harbor Logistics GmbH",
+          "customer_name": "Fabrikam Manufacturing",
+          "currency": "USD",
+          "subtotal": "2900.56",
+          "tax": "145.03",
+          "total": "3045.59",
+          "line_items": [
+            {
+              "description": "Laser toner cartridge",
+              "quantity": "7",
+              "unit_price": "57.03",
+              "amount": "399.21"
+            },
+            {
+              "description": "Monitor 27 inch",
+              "quantity": "1",
+              "unit_price": "273.71",
+              "amount": "273.71"
+            },
+            {
+              "description": "Safety gloves (pack of 12)",
+              "quantity": "11",
+              "unit_price": "22.47",
+              "amount": "247.17"
+            },
+            {
+              "description": "Network switch 24-port",
+              "quantity": "1",
+              "unit_price": "166.76",
+              "amount": "166.76"
+            },
+            {
+              "description": "Delivery and handling",
+              "quantity": "9",
+              "unit_price": "53.99",
+              "amount": "485.91"
+            },
+            {
+              "description": "Office chair ergonomic",
+              "quantity": "6",
+              "unit_price": "179.50",
+              "amount": "1077.00"
+            },
+            {
+              "description": "A4 copy paper (box)",
+              "quantity": "8",
+              "unit_price": "31.35",
+              "amount": "250.80"
+            }
+          ]
+        }
+      ],
+      "expect_issues": []
+    },
+    "pdf_receipt_3.pdf": {
+      "type": "pdf",
+      "category": "digital_pdf",
+      "expect": "success",
+      "invoices": [
+        {
+          "invoice_number": "BH2026-184",
+          "invoice_date": "2026-01-21",
+          "supplier_name": "Northwind Traders Ltd",
+          "customer_name": "Wide World Importers",
+          "currency": "USD",
+          "subtotal": "6436.59",
+          "tax": "482.74",
+          "total": "6919.33",
+          "line_items": [
+            {
+              "description": "Monitor 27 inch",
+              "quantity": "8",
+              "unit_price": "356.02",
+              "amount": "2848.16"
+            },
+            {
+              "description": "Network switch 24-port",
+              "quantity": "4",
+              "unit_price": "594.66",
+              "amount": "2378.64"
+            },
+            {
+              "description": "Delivery and handling",
+              "quantity": "12",
+              "unit_price": "20.69",
+              "amount": "248.28"
+            },
+            {
+              "description": "Cleaning service visit",
+              "quantity": "9",
+              "unit_price": "105.39",
+              "amount": "948.51"
+            },
+            {
+              "description": "Catering lunch package",
+              "quantity": "1",
+              "unit_price": "13.00",
+              "amount": "13.00"
+            }
+          ]
+        }
+      ],
+      "expect_issues": []
+    },
+    "pdf_multipage_34_items.pdf": {
+      "type": "pdf",
+      "category": "multipage_pdf",
+      "expect": "success",
+      "invoices": [
+        {
+          "invoice_number": "INV-2026-0901",
+          "invoice_date": "2026-05-09",
+          "supplier_name": "Acme Industrial Supplies Inc",
+          "customer_name": "Contoso Retail Group",
+          "currency": "USD",
+          "subtotal": "44182.34",
+          "tax": "3313.68",
+          "total": "47496.02",
+          "line_items": [
+            {
+              "description": "Printed brochures (100)",
+              "quantity": "5",
+              "unit_price": "111.00",
+              "amount": "555.00"
+            },
+            {
+              "description": "Safety gloves (pack of 12)",
+              "quantity": "8",
+              "unit_price": "25.02",
+              "amount": "200.16"
+            },
+            {
+              "description": "Software licence (annual)",
+              "quantity": "5",
+              "unit_price": "712.02",
+              "amount": "3560.10"
+            },
+            {
+              "description": "Network switch 24-port",
+              "quantity": "3",
+              "unit_price": "363.50",
+              "amount": "1090.50"
+            },
+            {
+              "description": "Wireless keyboard",
+              "quantity": "9",
+              "unit_price": "59.48",
+              "amount": "535.32"
+            },
+            {
+              "description": "USB-C docking station",
+              "quantity": "8",
+              "unit_price": "89.67",
+              "amount": "717.36"
+            },
+            {
+              "description": "Software licence (annual)",
+              "quantity": "9",
+              "unit_price": "786.73",
+              "amount": "7080.57"
+            },
+            {
+              "description": "Pallet storage per week",
+              "quantity": "5",
+              "unit_price": "15.87",
+              "amount": "79.35"
+            },
+            {
+              "description": "Office chair ergonomic",
+              "quantity": "4",
+              "unit_price": "155.80",
+              "amount": "623.20"
+            },
+            {
+              "description": "Laser toner cartridge",
+              "quantity": "1",
+              "unit_price": "60.25",
+              "amount": "60.25"
+            },
+            {
+              "description": "Software licence (annual)",
+              "quantity": "8",
+              "unit_price": "532.11",
+              "amount": "4256.88"
+            },
+            {
+              "description": "Monitor 27 inch",
+              "quantity": "7",
+              "unit_price": "338.60",
+              "amount": "2370.20"
+            },
+            {
+              "description": "Network switch 24-port",
+              "quantity": "11",
+              "unit_price": "269.57",
+              "amount": "2965.27"
+            },
+            {
+              "description": "Safety gloves (pack of 12)",
+              "quantity": "1",
+              "unit_price": "22.41",
+              "amount": "22.41"
+            },
+            {
+              "description": "Pallet storage per week",
+              "quantity": "3",
+              "unit_price": "26.40",
+              "amount": "79.20"
+            },
+            {
+              "description": "Monitor 27 inch",
+              "quantity": "9",
+              "unit_price": "385.16",
+              "amount": "3466.44"
+            },
+            {
+              "description": "Pallet storage per week",
+              "quantity": "10",
+              "unit_price": "34.05",
+              "amount": "340.50"
+            },
+            {
+              "description": "Laser toner cartridge",
+              "quantity": "4",
+              "unit_price": "62.97",
+              "amount": "251.88"
+            },
+            {
+              "description": "Laser toner cartridge",
+              "quantity": "10",
+              "unit_price": "90.95",
+              "amount": "909.50"
+            },
+            {
+              "description": "Software licence (annual)",
+              "quantity": "9",
+              "unit_price": "843.54",
+              "amount": "7591.86"
+            },
+            {
+              "description": "Printed brochures (100)",
+              "quantity": "12",
+              "unit_price": "70.13",
+              "amount": "841.56"
+            },
+            {
+              "description": "Laser toner cartridge",
+              "quantity": "10",
+              "unit_price": "93.28",
+              "amount": "932.80"
+            },
+            {
+              "description": "Delivery and handling",
+              "quantity": "10",
+              "unit_price": "36.96",
+              "amount": "369.60"
+            },
+            {
+              "description": "Consulting hours",
+              "quantity": "11",
+              "unit_price": "151.05",
+              "amount": "1661.55"
+            },
+            {
+              "description": "Delivery and handling",
+              "quantity": "3",
+              "unit_price": "23.31",
+              "amount": "69.93"
+            },
+            {
+              "description": "Monitor 27 inch",
+              "quantity": "5",
+              "unit_price": "191.59",
+              "amount": "957.95"
+            },
+            {
+              "description": "Delivery and handling",
+              "quantity": "7",
+              "unit_price": "29.03",
+              "amount": "203.21"
+            },
+            {
+              "description": "Printed brochures (100)",
+              "quantity": "2",
+              "unit_price": "44.90",
+              "amount": "89.80"
+            },
+            {
+              "description": "A4 copy paper (box)",
+              "quantity": "6",
+              "unit_price": "25.59",
+              "amount": "153.54"
+            },
+            {
+              "description": "Delivery and handling",
+              "quantity": "11",
+              "unit_price": "66.61",
+              "amount": "732.71"
+            },
+            {
+              "description": "Consulting hours",
+              "quantity": "2",
+              "unit_price": "143.00",
+              "amount": "286.00"
+            },
+            {
+              "description": "Laser toner cartridge",
+              "quantity": "6",
+              "unit_price": "90.34",
+              "amount": "542.04"
+            },
+            {
+              "description": "Catering lunch package",
+              "quantity": "10",
+              "unit_price": "10.30",
+              "amount": "103.00"
+            },
+            {
+              "description": "Laser toner cartridge",
+              "quantity": "5",
+              "unit_price": "96.54",
+              "amount": "482.70"
+            }
+          ]
+        }
+      ],
+      "expect_issues": []
+    },
+    "pdf_three_invoices.pdf": {
+      "type": "pdf",
+      "category": "multi_invoice_pdf",
+      "expect": "success",
+      "invoices": [
+        {
+          "invoice_number": "INV-2026-0701",
+          "invoice_date": "2026-10-28",
+          "supplier_name": "Greenleaf Catering Co",
+          "customer_name": "Tailspin Toys Ltd",
+          "currency": "USD",
+          "subtotal": "235.77",
+          "tax": "47.15",
+          "total": "282.92",
+          "line_items": [
+            {
+              "description": "Printed brochures (100)",
+              "quantity": "1",
+              "unit_price": "44.38",
+              "amount": "44.38"
+            },
+            {
+              "description": "Safety gloves (pack of 12)",
+              "quantity": "2",
+              "unit_price": "17.63",
+              "amount": "35.26"
+            },
+            {
+              "description": "Consulting hours",
+              "quantity": "1",
+              "unit_price": "110.77",
+              "amount": "110.77"
+            },
+            {
+              "description": "Delivery and handling",
+              "quantity": "2",
+              "unit_price": "22.68",
+              "amount": "45.36"
+            }
+          ]
+        },
+        {
+          "invoice_number": "INV-2026-0702",
+          "invoice_date": "2026-01-24",
+          "supplier_name": "Orion Facility Services",
+          "customer_name": "Contoso Retail Group",
+          "currency": "USD",
+          "subtotal": "9163.49",
+          "tax": "916.35",
+          "total": "10079.84",
+          "line_items": [
+            {
+              "description": "Wireless keyboard",
+              "quantity": "6",
+              "unit_price": "69.78",
+              "amount": "418.68"
+            },
+            {
+              "description": "Cleaning service visit",
+              "quantity": "4",
+              "unit_price": "137.33",
+              "amount": "549.32"
+            },
+            {
+              "description": "Software licence (annual)",
+              "quantity": "8",
+              "unit_price": "657.52",
+              "amount": "5260.16"
+            },
+            {
+              "description": "Safety gloves (pack of 12)",
+              "quantity": "11",
+              "unit_price": "12.89",
+              "amount": "141.79"
+            },
+            {
+              "description": "Printed brochures (100)",
+              "quantity": "11",
+              "unit_price": "96.30",
+              "amount": "1059.30"
+            },
+            {
+              "description": "Office chair ergonomic",
+              "quantity": "9",
+              "unit_price": "162.43",
+              "amount": "1461.87"
+            },
+            {
+              "description": "Delivery and handling",
+              "quantity": "7",
+              "unit_price": "38.91",
+              "amount": "272.37"
+            }
+          ]
+        },
+        {
+          "invoice_number": "INV-2026-0703",
+          "invoice_date": "2026-01-18",
+          "supplier_name": "Greenleaf Catering Co",
+          "customer_name": "Fabrikam Manufacturing",
+          "currency": "USD",
+          "subtotal": "3539.84",
+          "tax": "707.97",
+          "total": "4247.81",
+          "line_items": [
+            {
+              "description": "USB-C docking station",
+              "quantity": "12",
+              "unit_price": "227.00",
+              "amount": "2724.00"
+            },
+            {
+              "description": "Catering lunch package",
+              "quantity": "2",
+              "unit_price": "15.08",
+              "amount": "30.16"
+            },
+            {
+              "description": "Consulting hours",
+              "quantity": "7",
+              "unit_price": "112.24",
+              "amount": "785.68"
+            }
+          ]
+        }
+      ],
+      "expect_issues": []
+    },
+    "pdf_wrong_total.pdf": {
+      "type": "pdf",
+      "category": "validation",
+      "expect": "success",
+      "invoices": [
+        {
+          "invoice_number": "INV-2026-0666",
+          "invoice_date": "2026-03-12",
+          "supplier_name": "Orion Facility Services",
+          "customer_name": "Wide World Importers",
+          "currency": "USD",
+          "subtotal": "1675.28",
+          "tax": "335.06",
+          "total": "2110.34",
+          "line_items": [
+            {
+              "description": "Office chair ergonomic",
+              "quantity": "2",
+              "unit_price": "118.75",
+              "amount": "237.50"
+            },
+            {
+              "description": "USB-C docking station",
+              "quantity": "1",
+              "unit_price": "90.59",
+              "amount": "90.59"
+            },
+            {
+              "description": "A4 copy paper (box)",
+              "quantity": "9",
+              "unit_price": "32.50",
+              "amount": "292.50"
+            },
+            {
+              "description": "Laser toner cartridge",
+              "quantity": "10",
+              "unit_price": "94.51",
+              "amount": "945.10"
+            },
+            {
+              "description": "Cleaning service visit",
+              "quantity": "1",
+              "unit_price": "109.59",
+              "amount": "109.59"
+            }
+          ]
+        }
+      ],
+      "expect_issues": [
+        "TOTAL_MISMATCH"
+      ]
+    },
+    "pdf_missing_fields.pdf": {
+      "type": "pdf",
+      "category": "validation",
+      "expect": "success",
+      "invoices": [
+        {
+          "invoice_number": "AC-000777",
+          "invoice_date": null,
+          "supplier_name": "Blue Harbor Logistics GmbH",
+          "customer_name": null,
+          "currency": "GBP",
+          "subtotal": "9203.72",
+          "tax": "1380.56",
+          "total": "10584.28",
+          "line_items": [
+            {
+              "description": "Network switch 24-port",
+              "quantity": "4",
+              "unit_price": "232.05",
+              "amount": "928.20"
+            },
+            {
+              "description": "Safety gloves (pack of 12)",
+              "quantity": "3",
+              "unit_price": "9.16",
+              "amount": "27.48"
+            },
+            {
+              "description": "Delivery and handling",
+              "quantity": "11",
+              "unit_price": "73.75",
+              "amount": "811.25"
+            },
+            {
+              "description": "Software licence (annual)",
+              "quantity": "9",
+              "unit_price": "826.31",
+              "amount": "7436.79"
+            }
+          ]
+        }
+      ],
+      "expect_issues": [
+        "MISSING_FIELD"
+      ]
+    },
+    "pdf_line_math_error.pdf": {
+      "type": "pdf",
+      "category": "validation",
+      "expect": "success",
+      "invoices": [
+        {
+          "invoice_number": "INV-2026-0555",
+          "invoice_date": "2026-02-27",
+          "supplier_name": "Blue Harbor Logistics GmbH",
+          "customer_name": "Litware Consulting",
+          "currency": "USD",
+          "subtotal": "2797.96",
+          "tax": "559.59",
+          "total": "3357.55",
+          "line_items": [
+            {
+              "description": "Office chair ergonomic",
+              "quantity": "9",
+              "unit_price": "236.90",
+              "amount": "2132.10"
+            },
+            {
+              "description": "Pallet storage per week",
+              "quantity": "7",
+              "unit_price": "22.80",
+              "amount": "169.60"
+            },
+            {
+              "description": "Consulting hours",
+              "quantity": "6",
+              "unit_price": "82.71",
+              "amount": "496.26"
+            }
+          ]
+        }
+      ],
+      "expect_issues": [
+        "LINE_ITEM_MATH"
+      ]
+    },
+    "pdf_duplicate_of_classic_1.pdf": {
+      "type": "pdf",
+      "category": "validation",
+      "expect": "success",
+      "invoices": [
+        {
+          "invoice_number": "INV-2026-0107",
+          "invoice_date": "2026-04-20",
+          "supplier_name": "Orion Facility Services",
+          "customer_name": "Proseware Analytics",
+          "currency": "USD",
+          "subtotal": "175.32",
+          "tax": "8.77",
+          "total": "184.09",
+          "line_items": [
+            {
+              "description": "Catering lunch package",
+              "quantity": "9",
+              "unit_price": "19.48",
+              "amount": "175.32"
+            }
+          ]
+        }
+      ],
+      "expect_issues": [
+        "DUPLICATE_INVOICE"
+      ],
+      "requires": [
+        "pdf_classic_1.pdf"
+      ]
+    },
+    "scan_classic_1.pdf": {
+      "type": "pdf",
+      "category": "scanned_pdf",
+      "expect": "success",
+      "invoices": [
+        {
+          "invoice_number": "SC-2026-301",
+          "invoice_date": "2026-11-17",
+          "supplier_name": "Greenleaf Catering Co",
+          "customer_name": "Contoso Retail Group",
+          "currency": "USD",
+          "subtotal": "4019.67",
+          "tax": "401.97",
+          "total": "4421.64",
+          "line_items": [
+            {
+              "description": "Software licence (annual)",
+              "quantity": "9",
+              "unit_price": "446.63",
+              "amount": "4019.67"
+            }
+          ]
+        }
+      ],
+      "expect_issues": []
+    },
+    "scan_minimal_2.pdf": {
+      "type": "pdf",
+      "category": "scanned_pdf",
+      "expect": "success",
+      "invoices": [
+        {
+          "invoice_number": "SC-2026-302",
+          "invoice_date": "2026-09-26",
+          "supplier_name": "Maple Leaf Printing Corp",
+          "customer_name": "Proseware Analytics",
+          "currency": "GBP",
+          "subtotal": "8999.15",
+          "tax": "1349.87",
+          "total": "10349.02",
+          "line_items": [
+            {
+              "description": "Network switch 24-port",
+              "quantity": "3",
+              "unit_price": "411.53",
+              "amount": "1234.59"
+            },
+            {
+              "description": "Wireless keyboard",
+              "quantity": "12",
+              "unit_price": "49.48",
+              "amount": "593.76"
+            },
+            {
+              "description": "Office chair ergonomic",
+              "quantity": "4",
+              "unit_price": "170.36",
+              "amount": "681.44"
+            },
+            {
+              "description": "Pallet storage per week",
+              "quantity": "6",
+              "unit_price": "20.23",
+              "amount": "121.38"
+            },
+            {
+              "description": "Software licence (annual)",
+              "quantity": "6",
+              "unit_price": "569.69",
+              "amount": "3418.14"
+            },
+            {
+              "description": "Monitor 27 inch",
+              "quantity": "8",
+              "unit_price": "368.73",
+              "amount": "2949.84"
+            }
+          ]
+        }
+      ],
+      "expect_issues": []
+    },
+    "scan_twocol_3.pdf": {
+      "type": "pdf",
+      "category": "scanned_pdf",
+      "expect": "success",
+      "invoices": [
+        {
+          "invoice_number": "SC-2026-303",
+          "invoice_date": "2026-09-14",
+          "supplier_name": "Orion Facility Services",
+          "customer_name": "Proseware Analytics",
+          "currency": "EUR",
+          "subtotal": "1339.01",
+          "tax": "133.90",
+          "total": "1472.91",
+          "line_items": [
+            {
+              "description": "Laser toner cartridge",
+              "quantity": "7",
+              "unit_price": "70.19",
+              "amount": "491.33"
+            },
+            {
+              "description": "Software licence (annual)",
+              "quantity": "8",
+              "unit_price": "105.96",
+              "amount": "847.68"
+            }
+          ]
+        }
+      ],
+      "expect_issues": []
+    },
+    "image_classic_1.png": {
+      "type": "image",
+      "category": "image",
+      "expect": "success",
+      "invoices": [
+        {
+          "invoice_number": "IMG-2026-001",
+          "invoice_date": "2026-09-07",
+          "supplier_name": "Delta Electronics Pvt Ltd",
+          "customer_name": "Litware Consulting",
+          "currency": "USD",
+          "subtotal": "5323.00",
+          "tax": "266.15",
+          "total": "5589.15",
+          "line_items": [
+            {
+              "description": "Catering lunch package",
+              "quantity": "5",
+              "unit_price": "11.82",
+              "amount": "59.10"
+            },
+            {
+              "description": "Monitor 27 inch",
+              "quantity": "12",
+              "unit_price": "402.32",
+              "amount": "4827.84"
+            },
+            {
+              "description": "USB-C docking station",
+              "quantity": "2",
+              "unit_price": "218.03",
+              "amount": "436.06"
+            }
+          ]
+        }
+      ],
+      "expect_issues": []
+    },
+    "image_receipt_2.png": {
+      "type": "image",
+      "category": "image",
+      "expect": "success",
+      "invoices": [
+        {
+          "invoice_number": "IMG-2026-002",
+          "invoice_date": "2026-11-22",
+          "supplier_name": "Blue Harbor Logistics GmbH",
+          "customer_name": "Litware Consulting",
+          "currency": "USD",
+          "subtotal": "414.05",
+          "tax": "82.81",
+          "total": "496.86",
+          "line_items": [
+            {
+              "description": "Delivery and handling",
+              "quantity": "7",
+              "unit_price": "59.15",
+              "amount": "414.05"
+            }
+          ]
+        }
+      ],
+      "expect_issues": []
+    },
+    "image_classic_3.jpg": {
+      "type": "image",
+      "category": "image",
+      "expect": "success",
+      "invoices": [
+        {
+          "invoice_number": "IMG-2026-003",
+          "invoice_date": "2026-09-09",
+          "supplier_name": "Delta Electronics Pvt Ltd",
+          "customer_name": "Contoso Retail Group",
+          "currency": "USD",
+          "subtotal": "101.82",
+          "tax": "10.18",
+          "total": "112.00",
+          "line_items": [
+            {
+              "description": "A4 copy paper (box)",
+              "quantity": "3",
+              "unit_price": "33.94",
+              "amount": "101.82"
+            }
+          ]
+        }
+      ],
+      "expect_issues": []
+    },
+    "image_minimal_4_poor.jpg": {
+      "type": "image",
+      "category": "image_poor",
+      "expect": "success",
+      "invoices": [
+        {
+          "invoice_number": "IMG-2026-004",
+          "invoice_date": "2026-03-24",
+          "supplier_name": "Northwind Traders Ltd",
+          "customer_name": "Fabrikam Manufacturing",
+          "currency": "GBP",
+          "subtotal": "6753.61",
+          "tax": "1350.72",
+          "total": "8104.33",
+          "line_items": [
+            {
+              "description": "Cleaning service visit",
+              "quantity": "5",
+              "unit_price": "128.66",
+              "amount": "643.30"
+            },
+            {
+              "description": "Software licence (annual)",
+              "quantity": "5",
+              "unit_price": "567.21",
+              "amount": "2836.05"
+            },
+            {
+              "description": "Safety gloves (pack of 12)",
+              "quantity": "3",
+              "unit_price": "23.91",
+              "amount": "71.73"
+            },
+            {
+              "description": "Network switch 24-port",
+              "quantity": "4",
+              "unit_price": "562.75",
+              "amount": "2251.00"
+            },
+            {
+              "description": "Laser toner cartridge",
+              "quantity": "1",
+              "unit_price": "123.64",
+              "amount": "123.64"
+            },
+            {
+              "description": "Consulting hours",
+              "quantity": "7",
+              "unit_price": "118.27",
+              "amount": "827.89"
+            }
+          ]
+        }
+      ],
+      "expect_issues": []
+    },
+    "image_multipage.tiff": {
+      "type": "image",
+      "category": "tiff_multipage",
+      "expect": "success",
+      "invoices": [
+        {
+          "invoice_number": "TIF-2026-1",
+          "invoice_date": "2026-04-05",
+          "supplier_name": "Acme Industrial Supplies Inc",
+          "customer_name": "Tailspin Toys Ltd",
+          "currency": "USD",
+          "subtotal": "2889.62",
+          "tax": "577.92",
+          "total": "3467.54",
+          "line_items": [
+            {
+              "description": "Laser toner cartridge",
+              "quantity": "11",
+              "unit_price": "45.32",
+              "amount": "498.52"
+            },
+            {
+              "description": "Pallet storage per week",
+              "quantity": "6",
+              "unit_price": "14.60",
+              "amount": "87.60"
+            },
+            {
+              "description": "Office chair ergonomic",
+              "quantity": "6",
+              "unit_price": "179.17",
+              "amount": "1075.02"
+            },
+            {
+              "description": "A4 copy paper (box)",
+              "quantity": "4",
+              "unit_price": "39.79",
+              "amount": "159.16"
+            },
+            {
+              "description": "Monitor 27 inch",
+              "quantity": "3",
+              "unit_price": "356.44",
+              "amount": "1069.32"
+            }
+          ]
+        },
+        {
+          "invoice_number": "TIF-2026-2",
+          "invoice_date": "2026-02-18",
+          "supplier_name": "Sunrise Office Solutions LLC",
+          "customer_name": "Proseware Analytics",
+          "currency": "USD",
+          "subtotal": "2215.48",
+          "tax": "332.32",
+          "total": "2547.80",
+          "line_items": [
+            {
+              "description": "A4 copy paper (box)",
+              "quantity": "7",
+              "unit_price": "28.75",
+              "amount": "201.25"
+            },
+            {
+              "description": "Printed brochures (100)",
+              "quantity": "10",
+              "unit_price": "84.39",
+              "amount": "843.90"
+            },
+            {
+              "description": "USB-C docking station",
+              "quantity": "11",
+              "unit_price": "89.25",
+              "amount": "981.75"
+            },
+            {
+              "description": "Pallet storage per week",
+              "quantity": "6",
+              "unit_price": "31.43",
+              "amount": "188.58"
+            }
+          ]
+        }
+      ],
+      "expect_issues": []
+    },
+    "register_2026.xlsx": {
+      "type": "xlsx",
+      "category": "spreadsheet_register",
+      "expect": "success",
+      "invoices": [
+        {
+          "invoice_number": "INV-2026-0107",
+          "invoice_date": "2026-04-20",
+          "supplier_name": "Orion Facility Services",
+          "customer_name": "Proseware Analytics",
+          "currency": "USD",
+          "subtotal": "175.32",
+          "tax": "8.77",
+          "total": "184.09",
+          "line_items": [
+            {
+              "description": "Catering lunch package",
+              "quantity": "9",
+              "unit_price": "19.48",
+              "amount": "175.32"
+            }
+          ]
+        },
+        {
+          "invoice_number": "INV-2026-0114",
+          "invoice_date": "2026-11-11",
+          "supplier_name": "Sunrise Office Solutions LLC",
+          "customer_name": "Wide World Importers",
+          "currency": "USD",
+          "subtotal": "2457.21",
+          "tax": "368.58",
+          "total": "2925.79",
+          "line_items": [
+            {
+              "description": "Monitor 27 inch",
+              "quantity": "8",
+              "unit_price": "238.62",
+              "amount": "1908.96"
+            },
+            {
+              "description": "Printed brochures (100)",
+              "quantity": "1",
+              "unit_price": "48.22",
+              "amount": "48.22"
+            },
+            {
+              "description": "USB-C docking station",
+              "quantity": "2",
+              "unit_price": "117.06",
+              "amount": "234.12"
+            },
+            {
+              "description": "Wireless keyboard",
+              "quantity": "2",
+              "unit_price": "56.83",
+              "amount": "113.66"
+            },
+            {
+              "description": "Cleaning service visit",
+              "quantity": "1",
+              "unit_price": "152.25",
+              "amount": "152.25"
+            }
+          ]
+        },
+        {
+          "invoice_number": "INV-2026-0121",
+          "invoice_date": "2026-09-18",
+          "supplier_name": "Delta Electronics Pvt Ltd",
+          "customer_name": "Tailspin Toys Ltd",
+          "currency": "USD",
+          "subtotal": "556.85",
+          "tax": "27.84",
+          "total": "584.69",
+          "line_items": [
+            {
+              "description": "Catering lunch package",
+              "quantity": "7",
+              "unit_price": "24.27",
+              "amount": "169.89"
+            },
+            {
+              "description": "Pallet storage per week",
+              "quantity": "9",
+              "unit_price": "38.12",
+              "amount": "343.08"
+            },
+            {
+              "description": "Safety gloves (pack of 12)",
+              "quantity": "2",
+              "unit_price": "21.94",
+              "amount": "43.88"
+            }
+          ]
+        },
+        {
+          "invoice_number": "NW/26/0128",
+          "invoice_date": "2026-10-16",
+          "supplier_name": "Maple Leaf Printing Corp",
+          "customer_name": "Proseware Analytics",
+          "currency": "EUR",
+          "subtotal": "2493.86",
+          "tax": "374.08",
+          "total": "2867.94",
+          "line_items": [
+            {
+              "description": "Laser toner cartridge",
+              "quantity": "10",
+              "unit_price": "95.62",
+              "amount": "956.20"
+            },
+            {
+              "description": "Software licence (annual)",
+              "quantity": "1",
+              "unit_price": "582.45",
+              "amount": "582.45"
+            },
+            {
+              "description": "USB-C docking station",
+              "quantity": "6",
+              "unit_price": "145.54",
+              "amount": "873.24"
+            },
+            {
+              "description": "Safety gloves (pack of 12)",
+              "quantity": "7",
+              "unit_price": "11.71",
+              "amount": "81.97"
+            }
+          ]
+        },
+        {
+          "invoice_number": "NW/26/0135",
+          "invoice_date": "2026-10-14",
+          "supplier_name": "Blue Harbor Logistics GmbH",
+          "customer_name": "Proseware Analytics",
+          "currency": "EUR",
+          "subtotal": "4409.30",
+          "tax": "220.47",
+          "total": "4629.77",
+          "line_items": [
+            {
+              "description": "Monitor 27 inch",
+              "quantity": "8",
+              "unit_price": "290.46",
+              "amount": "2323.68"
+            },
+            {
+              "description": "Safety gloves (pack of 12)",
+              "quantity": "9",
+              "unit_price": "18.59",
+              "amount": "167.31"
+            },
+            {
+              "description": "Printed brochures (100)",
+              "quantity": "7",
+              "unit_price": "113.51",
+              "amount": "794.57"
+            },
+            {
+              "description": "Cleaning service visit",
+              "quantity": "9",
+              "unit_price": "124.86",
+              "amount": "1123.74"
+            }
+          ]
+        },
+        {
+          "invoice_number": "NW/26/0142",
+          "invoice_date": "2026-09-28",
+          "supplier_name": "Delta Electronics Pvt Ltd",
+          "customer_name": "Litware Consulting",
+          "currency": "EUR",
+          "subtotal": "8673.26",
+          "tax": "867.33",
+          "total": "9540.59",
+          "line_items": [
+            {
+              "description": "Monitor 27 inch",
+              "quantity": "8",
+              "unit_price": "206.66",
+              "amount": "1653.28"
+            },
+            {
+              "description": "Software licence (annual)",
+              "quantity": "8",
+              "unit_price": "399.05",
+              "amount": "3192.40"
+            },
+            {
+              "description": "A4 copy paper (box)",
+              "quantity": "2",
+              "unit_price": "43.66",
+              "amount": "87.32"
+            },
+            {
+              "description": "USB-C docking station",
+              "quantity": "12",
+              "unit_price": "144.84",
+              "amount": "1738.08"
+            },
+            {
+              "description": "Cleaning service visit",
+              "quantity": "11",
+              "unit_price": "116.90",
+              "amount": "1285.90"
+            },
+            {
+              "description": "Delivery and handling",
+              "quantity": "12",
+              "unit_price": "59.69",
+              "amount": "716.28"
+            }
+          ]
+        },
+        {
+          "invoice_number": "INV-2026-0999",
+          "invoice_date": "2026-11-28",
+          "supplier_name": "Maple Leaf Printing Corp",
+          "customer_name": "Wide World Importers",
+          "currency": "USD",
+          "subtotal": "1262.26",
+          "tax": "126.23",
+          "total": "1388.49",
+          "line_items": [
+            {
+              "description": "Catering lunch package",
+              "quantity": "5",
+              "unit_price": "14.43",
+              "amount": "72.15"
+            },
+            {
+              "description": "A4 copy paper (box)",
+              "quantity": "11",
+              "unit_price": "27.25",
+              "amount": "299.75"
+            },
+            {
+              "description": "Printed brochures (100)",
+              "quantity": "3",
+              "unit_price": "88.24",
+              "amount": "264.72"
+            },
+            {
+              "description": "Safety gloves (pack of 12)",
+              "quantity": "7",
+              "unit_price": "28.73",
+              "amount": "201.11"
+            },
+            {
+              "description": "Wireless keyboard",
+              "quantity": "9",
+              "unit_price": "47.17",
+              "amount": "424.53"
+            }
+          ]
+        }
+      ],
+      "expect_issues": [
+        "TOTAL_MISMATCH"
+      ],
+      "crosscheck_mismatch": [
+        "INV-2026-0114"
+      ]
+    },
+    "form_invoice.xlsx": {
+      "type": "xlsx",
+      "category": "spreadsheet_form",
+      "expect": "success",
+      "invoices": [
+        {
+          "invoice_number": "FRM-2026-044",
+          "invoice_date": "2026-07-07",
+          "supplier_name": "Blue Harbor Logistics GmbH",
+          "customer_name": "Wide World Importers",
+          "currency": "USD",
+          "subtotal": "3844.20",
+          "tax": "768.84",
+          "total": "4613.04",
+          "line_items": [
+            {
+              "description": "Catering lunch package",
+              "quantity": "8",
+              "unit_price": "13.50",
+              "amount": "108.00"
+            },
+            {
+              "description": "Laser toner cartridge",
+              "quantity": "12",
+              "unit_price": "102.10",
+              "amount": "1225.20"
+            },
+            {
+              "description": "Network switch 24-port",
+              "quantity": "6",
+              "unit_price": "418.50",
+              "amount": "2511.00"
+            }
+          ]
+        }
+      ],
+      "expect_issues": []
+    },
+    "ledger_legacy.xls": {
+      "type": "xls",
+      "category": "spreadsheet_register",
+      "expect": "success",
+      "invoices": [
+        {
+          "invoice_number": "AC-000149",
+          "invoice_date": "2026-07-18",
+          "supplier_name": "Northwind Traders Ltd",
+          "customer_name": "Proseware Analytics",
+          "currency": "GBP",
+          "subtotal": "12529.75",
+          "tax": "1879.46",
+          "total": "14409.21",
+          "line_items": []
+        },
+        {
+          "invoice_number": "AC-000156",
+          "invoice_date": "2026-07-27",
+          "supplier_name": "Maple Leaf Printing Corp",
+          "customer_name": "Contoso Retail Group",
+          "currency": "GBP",
+          "subtotal": "915.09",
+          "tax": "68.63",
+          "total": "983.72",
+          "line_items": []
+        },
+        {
+          "invoice_number": "AC-000163",
+          "invoice_date": "2026-10-02",
+          "supplier_name": "Delta Electronics Pvt Ltd",
+          "customer_name": "Adventure Works Cycles",
+          "currency": "GBP",
+          "subtotal": "2091.35",
+          "tax": "104.57",
+          "total": "2195.92",
+          "line_items": []
+        }
+      ],
+      "expect_issues": []
+    },
+    "payables_export.csv": {
+      "type": "csv",
+      "category": "spreadsheet_register",
+      "expect": "success",
+      "invoices": [
+        {
+          "invoice_number": "BH2026-170",
+          "invoice_date": "2026-05-17",
+          "supplier_name": "Orion Facility Services",
+          "customer_name": "Wide World Importers",
+          "currency": "USD",
+          "subtotal": "7800.98",
+          "tax": "1560.20",
+          "total": "9361.18",
+          "line_items": []
+        },
+        {
+          "invoice_number": "BH2026-177",
+          "invoice_date": "2026-08-15",
+          "supplier_name": "Blue Harbor Logistics GmbH",
+          "customer_name": "Fabrikam Manufacturing",
+          "currency": "USD",
+          "subtotal": "2900.56",
+          "tax": "145.03",
+          "total": "3045.59",
+          "line_items": []
+        },
+        {
+          "invoice_number": "BH2026-184",
+          "invoice_date": "2026-01-21",
+          "supplier_name": "Northwind Traders Ltd",
+          "customer_name": "Wide World Importers",
+          "currency": "USD",
+          "subtotal": "6436.59",
+          "tax": "482.74",
+          "total": "6919.33",
+          "line_items": []
+        }
+      ],
+      "expect_issues": []
+    },
+    "bad_corrupted.pdf": {
+      "type": "pdf",
+      "category": "corrupted",
+      "expect": "fail"
+    },
+    "bad_encrypted.pdf": {
+      "type": "pdf",
+      "category": "corrupted",
+      "expect": "fail"
+    },
+    "bad_corrupted.xlsx": {
+      "type": "xlsx",
+      "category": "corrupted",
+      "expect": "fail"
+    },
+    "bad_empty.csv": {
+      "type": "csv",
+      "category": "corrupted",
+      "expect": "reject"
+    },
+    "bad_fake_image.png": {
+      "type": "image",
+      "category": "corrupted",
+      "expect": "reject"
+    }
+  }
+}
