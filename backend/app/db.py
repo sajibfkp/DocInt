@@ -46,8 +46,16 @@ def embedded_url(settings: Settings) -> str:
     exists = srv.psql("SELECT 1 FROM pg_database WHERE datname='docint';")
     if "1 row" not in exists:
         srv.psql("CREATE DATABASE docint;")
-    base = srv.get_uri()  # postgresql://postgres:@host:port/postgres
-    return base.rsplit("/", 1)[0] + "/docint"
+    return with_database(srv.get_uri(), "docint")
+
+
+def with_database(uri: str, dbname: str) -> str:
+    """Swap the database name in a PostgreSQL URI. On Linux pgserver returns a unix socket in the query string
+    (postgresql://postgres:@/postgres?host=/path/to/pgdata), so only the URL path may change."""
+    from urllib.parse import urlsplit, urlunsplit
+
+    parts = urlsplit(uri)
+    return urlunsplit(parts._replace(path="/" + dbname))
 
 
 def resolve_url(settings: Settings | None = None) -> str:

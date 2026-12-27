@@ -131,3 +131,14 @@ def test_csv_semicolon_cp1252(data_dir):
 def test_corrupted_xlsx_raises(data_dir):
     with pytest.raises(CorruptFile):
         list(read_pages(data_dir / "bad_corrupted.xlsx", "xlsx"))
+
+
+def test_with_database_keeps_unix_socket_path():
+    from app.db import with_database
+
+    # Linux pgserver: socket directory in the query string (must not be touched)
+    assert with_database("postgresql://postgres:@/postgres?host=/home/user/app/storage/pgdata", "docint") == \
+        "postgresql://postgres:@/docint?host=/home/user/app/storage/pgdata"
+    # Windows pgserver: TCP host and port
+    assert with_database("postgresql://postgres:@localhost:5432/postgres", "docint") == \
+        "postgresql://postgres:@localhost:5432/docint"
