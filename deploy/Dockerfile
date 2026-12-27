@@ -29,6 +29,8 @@ COPY --chown=user database/ database/
 COPY --chown=user samples/data/ samples/data/
 COPY --chown=user deploy/start.sh deploy/start.sh
 COPY --from=web --chown=user /web/.next/standalone frontend/
+# WORKDIR was created by root: give the app user its folder (storage/ holds uploads and the database).
+RUN mkdir -p storage && chown -R user:user /home/user/app
 USER user
 ENV HOME=/home/user PYTHONUNBUFFERED=1 NODE_ENV=production PORT=7860 \
     MALLOC_ARENA_MAX=2 NODE_OPTIONS=--max-old-space-size=128 \

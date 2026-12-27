@@ -7,11 +7,14 @@ cd /home/user/app
 export DOCINT__Security__ApiKeys="$(python -c 'import secrets; print(secrets.token_urlsafe(32))')"
 
 (cd backend && exec python -m uvicorn app.main:app --host 127.0.0.1 --port 8000 --workers 1) &
-
-for i in $(seq 1 180); do
-  curl -sf http://127.0.0.1:8000/api/health >/dev/null && break
+API_PID=$!
+up=0
+for i in $(seq 1 300); do
+  if curl -sf http://127.0.0.1:8000/api/health >/dev/null; then up=1; break; fi
+  kill -0 "$API_PID" 2>/dev/null || { echo "API process exited during startup" >&2; exit 1; }
   sleep 1
 done
+[ "$up" = 1 ] || { echo "API did not become healthy in 300 s" >&2; exit 1; }
 echo "API is up"
 
 # Demo data: upload the labeled sample files in the background, one at a time (the worker processes them).
