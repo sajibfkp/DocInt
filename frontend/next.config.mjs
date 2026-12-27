@@ -4,6 +4,8 @@
 const frameAncestors = process.env.DOCINT_FRAME_ANCESTORS;
 
 const nextConfig = {
+  // DOCINT_STANDALONE=1 (Docker build): self-contained server in .next/standalone, smaller and lighter on memory.
+  ...(process.env.DOCINT_STANDALONE ? { output: "standalone" } : {}),
   reactStrictMode: true,
   poweredByHeader: false,
   async headers() {

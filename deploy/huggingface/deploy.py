@@ -1,6 +1,6 @@
 """Publish the demo to a Hugging Face Space (Docker SDK).
 
-One-time: create a free account at huggingface.co, make a token with "write" access
+Needs a Hugging Face PRO plan (Docker Spaces are not free). One-time: create a free account at huggingface.co, make a token with "write" access
 (Settings -> Access Tokens), then in a terminal:  backend\\.venv\\Scripts\\hf auth login
 Deploy (from the repository root):  backend\\.venv\\Scripts\\python deploy\\huggingface\\deploy.py [space-name]
 
@@ -22,7 +22,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 HERE = pathlib.Path(__file__).resolve().parent
 # Only what the image needs (keeps the upload small).
 INCLUDE = ("backend/", "frontend/", "config/appsettings.example.json", "database/", "samples/data/",
-           "deploy/huggingface/start.sh", "README.md", "LICENSE")
+           "deploy/start.sh", "README.md", "LICENSE")
 SKIP = ("backend/tests/",)
 
 
@@ -40,7 +40,8 @@ def main() -> None:
             members = [m for m in tar.getmembers()
                        if m.name.startswith(INCLUDE) and not m.name.startswith(SKIP)]
             tar.extractall(out, members=members, filter="data")
-        (out / "Dockerfile").write_text((HERE / "Dockerfile").read_text(encoding="utf-8"), encoding="utf-8")
+        dockerfile = (HERE.parent / "Dockerfile").read_text(encoding="utf-8")
+        (out / "Dockerfile").write_text(dockerfile.replace('ARG FRAME_ANCESTORS=""', 'ARG FRAME_ANCESTORS="https://huggingface.co"'), encoding="utf-8")
         (out / ".dockerignore").write_text("**/node_modules\n**/.next\n**/.venv\nstorage\n", encoding="utf-8")
         readme = (HERE / "README.md").read_text(encoding="utf-8") + (out / "README.md").read_text(encoding="utf-8")
         (out / "README.md").write_text(readme, encoding="utf-8")

@@ -30,6 +30,7 @@ searchable by keyword and by meaning, through a REST API and a Next.js web UI.
 | Evaluation report (measured metrics) | [`docs/evaluation-report.md`](docs/evaluation-report.md), raw data in `eval/results-*.json` |
 | Labeled sample documents | `samples/data/` (35 files), `samples/labels.json`; generator `samples/generate_samples.py` |
 | Word guide with screenshots (setup, process walkthrough, user guide) | [`docs/DocInt-User-Guide.docx`](docs/DocInt-User-Guide.docx) (PDF copy alongside); rebuild with `docs/userguide-build/` |
+| Online demo deployment (one Docker container; Render blueprint) | [`deploy/README.md`](deploy/README.md), [`render.yaml`](render.yaml) |
 | AI prompts and AI-assistance disclosure | [`docs/ai-prompts-and-disclosure.md`](docs/ai-prompts-and-disclosure.md) |
 
 ## Quick start (Windows, no database install needed)

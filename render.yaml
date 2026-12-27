@@ -1,0 +1,11 @@
+# Render Blueprint: one free web service running the whole demo from deploy/Dockerfile.
+# In Render: New > Blueprint > pick this repository > Apply.
+services:
+  - type: web
+    name: docint
+    runtime: docker
+    plan: free
+    dockerfilePath: ./deploy/Dockerfile
+    dockerContext: .
+    healthCheckPath: /
+    autoDeploy: true
