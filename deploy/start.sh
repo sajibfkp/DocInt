@@ -18,8 +18,11 @@ done
 echo "API is up"
 
 # Demo data: upload the labeled sample files in the background, one at a time (the worker processes them).
+# Scans and photos need OCR, whose memory peak does not fit next to everything else in 512 MB, so they are
+# left out here; visitors can still upload them (set SEED_OCR=1 on a host with more memory to include them).
 (
   for f in samples/data/*; do
+    case "$(basename "$f")" in scan_*|image_*) [ "${SEED_OCR:-0}" = 1 ] || continue ;; esac
     curl -s -o /dev/null -H "X-API-Key: ${DOCINT__Security__ApiKeys}" -F "files=@${f}" \
       http://127.0.0.1:8000/api/documents || true
   done

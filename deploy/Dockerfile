@@ -37,6 +37,8 @@ ENV HOME=/home/user PYTHONUNBUFFERED=1 NODE_ENV=production PORT=7860 \
     DOCINT__Ollama__Enabled=false \
     DOCINT__Storage__Root=/home/user/app/storage \
     DOCINT__Worker__Concurrency=1 \
+    DOCINT__Worker__OcrDpi=150 \
+    OMP_NUM_THREADS=1 \
     DOCINT__Llm__MaxParallel=1 \
     DOCINT__Database__PoolMax=4 \
     DOCINT__Security__MaxUploadMb=20 \
