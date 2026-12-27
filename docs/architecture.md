@@ -1,67 +1,24 @@
 # Architecture
 
+## Overview
+
+![How a document moves through DocInt](diagrams/pipeline-overview.png)
+
 ## Components
 
-```mermaid
-flowchart LR
-    U[User / browser] -->|HTTPS| W[Next.js UI<br/>:3000]
-    W -->|/api/proxy/*<br/>adds X-API-Key server-side| A[FastAPI REST API<br/>:8000]
-    C[Other systems] -->|REST + X-API-Key| A
+![System components](diagrams/components.png)
 
-    A -->|store file| FS[(File storage<br/>storage/uploads)]
-    A -->|INSERT document + job| PG[(PostgreSQL + pgvector<br/>data · full-text · vectors · job queue)]
-
-    subgraph Workers["Background workers (in-process threads or separate processes)"]
-        Q[Claim job<br/>FOR UPDATE SKIP LOCKED] --> R[Read / OCR / parse]
-        R --> S[Segment invoices]
-        S --> X[AI extraction<br/>+ grounding check]
-        X --> V[Validation rules<br/>+ duplicate check]
-        V --> I[Chunk + embed]
-    end
-    PG <--> Q
-    FS --> R
-    I --> PG
-    V --> PG
-
-    X -->|1. if ApiKey set| CL[OpenAI / Anthropic]
-    X -->|2. fallback| OL[Ollama<br/>llama3.2:3b]
-    X -->|3. last resort| RB[Rule-based extractor]
-    I -->|embeddings| CL
-    I -->|fallback| OL
-```
+<sub>Diagram source: [`diagrams/src/components.html`](diagrams/src/components.html) (HTML).</sub>
 
 ## Processing pipeline (one document)
 
-```mermaid
-flowchart TD
-    up[Upload] --> sniff{Magic-byte check<br/>size limit}
-    sniff -->|unsupported / empty| rej[Rejected at upload<br/>HTTP response says why]
-    sniff -->|ok| q[document=queued<br/>processing_job=queued]
-    q --> claim[Worker claims job<br/>attempts+1]
-    claim --> kind{File type}
-    kind -->|PDF| pdf[Text layer per page]
-    pdf -->|page has text| lines
-    pdf -->|"< 40 chars (scanned)"| ocr
-    kind -->|JPG/PNG/TIFF| ocr[RapidOCR<br/>preprocess → OCR → retry on cleaned image if low confidence]
-    kind -->|XLSX/XLS/CSV| sheets[pandas: every sheet<br/>encoding + delimiter detection]
-    ocr --> lines[Rebuild visual lines from word boxes]
-    lines --> seg[Split into invoices<br/>by invoice-number change]
-    sheets --> map{Header row with<br/>invoice-number column?}
-    map -->|yes| reg[Column mapping<br/>join header + line sheets]
-    map -->|no, form layout| seg
-    seg --> llm[LLM chain → JSON]
-    llm --> ground[Grounding: discard values<br/>not present in the text]
-    ground --> merge[Fill gaps from rules<br/>flag AI/rules disagreement]
-    reg --> val
-    merge --> val[Validation rules<br/>duplicates]
-    val --> store[(invoice, line items,<br/>validation_issue)]
-    store --> emb[Chunk pages → embeddings]
-    emb --> done{Any open error?}
-    done -->|yes| review[needs_review]
-    done -->|no| ok[completed]
-    claim -.->|CorruptFile / encrypted| failed[failed, no retry]
-    claim -.->|transient error| retry[re-queued, backoff 5s·2ⁿ<br/>failed after MaxAttempts]
-```
+![Processing pipeline for one document](diagrams/pipeline-detail.png)
+
+<sub>Diagram source: [`diagrams/src/pipeline-detail.mmd`](diagrams/src/pipeline-detail.mmd) (Mermaid).</sub>
+
+## AI provider fallback
+
+![AI provider fallback chain](diagrams/llm-fallback.png)
 
 ## Key design points
 

@@ -21,14 +21,14 @@ searchable by keyword and by meaning, through a REST API and a Next.js web UI.
 |---|---|
 | Source code | `backend/`, `frontend/` |
 | README and setup | this file |
-| Architecture diagram | [`docs/architecture.md`](docs/architecture.md) |
+| **All technical documentation in one PDF** (architecture, diagrams, schema, API, evaluation, tests, AI disclosure) | [`docs/DocInt-Technical-Documentation.pdf`](docs/DocInt-Technical-Documentation.pdf); rebuild with `docs/pdf-build/build_pdf.py` |
+| Architecture diagrams (PNG images) | [`docs/architecture.md`](docs/architecture.md), images in [`docs/diagrams/`](docs/diagrams/) |
 | Database schema (diagram + tables) | [`docs/database-schema.md`](docs/database-schema.md), SQL script [`database/schema.sql`](database/schema.sql) |
 | API reference | [`docs/api.md`](docs/api.md), plus live OpenAPI at `http://127.0.0.1:8000/docs` |
 | Processing pipelines (PDF, image, Excel, CSV) | `backend/app/processing/`, described in `docs/architecture.md` |
 | Automated tests and results | `backend/tests/`, [`docs/test-results.md`](docs/test-results.md), `docs/test-results.xml` |
 | Evaluation report (measured metrics) | [`docs/evaluation-report.md`](docs/evaluation-report.md), raw data in `eval/results-*.json` |
 | Labeled sample documents | `samples/data/` (35 files), `samples/labels.json`; generator `samples/generate_samples.py` |
-| Walkthrough recording script | [`docs/walkthrough.md`](docs/walkthrough.md) |
 | Word guide with screenshots (setup, process walkthrough, user guide) | [`docs/DocInt-User-Guide.docx`](docs/DocInt-User-Guide.docx) (PDF copy alongside); rebuild with `docs/userguide-build/` |
 | AI prompts and AI-assistance disclosure | [`docs/ai-prompts-and-disclosure.md`](docs/ai-prompts-and-disclosure.md) |
 

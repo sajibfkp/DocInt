@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>DocInt components</title>
+<style>
+  body { font-family: "Segoe UI", Arial, sans-serif; margin: 0; background: #fff; color: #1f2328; }
+  #fig { width: 1200px; padding: 26px 30px; box-sizing: border-box; }
+  h2 { font-size: 20px; margin: 0 0 16px; font-weight: 600; }
+  .tier { border: 1.5px dashed #c9d1d9; border-radius: 12px; padding: 12px 14px 14px; position: relative; }
+  .tier > .lbl { font-size: 12px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: #57606a; margin-bottom: 8px; }
+  .row { display: flex; align-items: stretch; gap: 0; }
+  .box { flex: 1; border: 1.5px solid #c9d1d9; border-radius: 10px; padding: 10px 12px; background: #f6f8fa; }
+  .box b { display: block; font-size: 15px; margin-bottom: 3px; }
+  .box span { font-size: 12.5px; color: #57606a; line-height: 1.35; display: block; }
+  .box.accent { background: #eef4ff; border-color: #8fb3ff; }
+  .box.store { background: #f1f8f2; border-color: #8cc79a; }
+  .box.ai { background: #fff8e6; border-color: #e3b341; }
+  .arrow { width: 30px; display: flex; align-items: center; justify-content: center; color: #8c959f; font-size: 22px; flex: none; }
+  .gap { width: 22px; flex: none; }
+  .vlink { display: flex; justify-content: space-around; color: #57606a; font-size: 12.5px; margin: 4px 0; }
+  .vlink div { text-align: center; }
+  .vlink i { display: block; font-style: normal; color: #8c959f; font-size: 22px; line-height: 22px; }
+  .note { font-size: 12.5px; color: #57606a; margin-top: 12px; }
+</style></head>
+<body>
+<div id="fig">
+  <h2>DocInt system components</h2>
+
+  <div class="tier"><div class="lbl">Clients</div>
+    <div class="row">
+      <div class="box"><b>User / browser</b><span>Opens the web UI over HTTPS.</span></div>
+      <div class="arrow">→</div>
+      <div class="box accent"><b>Next.js UI (:3000)</b><span>Dashboard, document detail, review queue, search, cross-check. A server-side proxy adds the API key, so the browser never sees it.</span></div>
+      <div class="gap"></div>
+      <div class="box"><b>Other systems</b><span>Call the REST API directly with the X-API-Key header.</span></div>
+    </div>
+  </div>
+
+  <div class="vlink"><div><i>↓</i>/api/proxy/* + X-API-Key</div><div><i>↓</i>REST + X-API-Key</div></div>
+
+  <div class="row">
+    <div class="box accent"><b>FastAPI REST API (:8000)</b><span>Upload checks (file type from bytes, size limit, SHA-256 duplicate file), documents, invoices, corrections with audit trail, keyword + semantic search, cross-check, reprocessing. Stateless: run several behind a load balancer.</span></div>
+  </div>
+
+  <div class="vlink"><div><i>↓</i>store file</div><div><i>↓</i>INSERT document + job</div></div>
+
+  <div class="row">
+    <div class="box store"><b>File storage</b><span>storage/uploads (swap for blob storage when scaling out).</span></div>
+    <div class="gap"></div>
+    <div class="box store" style="flex:2"><b>PostgreSQL + pgvector</b><span>Documents, pages, invoices, line items, validation issues, audit history · full-text (GIN) · vectors (HNSW) · durable job queue.</span></div>
+  </div>
+
+  <div class="vlink"><div><i>↓</i>file read by worker</div><div><i>↕</i>claim next job (FOR UPDATE SKIP LOCKED) · save results and vectors</div></div>
+
+  <div class="tier"><div class="lbl">Background workers (threads in the API, or separate processes on other machines)</div>
+    <div class="row">
+      <div class="box"><b>Claim job</b><span>Retries with back-off; stale locks re-queued.</span></div>
+      <div class="arrow">→</div>
+      <div class="box"><b>Read / OCR</b><span>PDF text layer, RapidOCR for scans and images, every Excel/CSV sheet.</span></div>
+      <div class="arrow">→</div>
+      <div class="box"><b>Segment</b><span>Split into invoices by invoice-number change.</span></div>
+      <div class="arrow">→</div>
+      <div class="box accent"><b>AI extraction</b><span>JSON fields + line items, then grounding check discards invented values.</span></div>
+      <div class="arrow">→</div>
+      <div class="box"><b>Validate</b><span>Arithmetic, dates, tax, required fields, duplicates.</span></div>
+      <div class="arrow">→</div>
+      <div class="box"><b>Chunk + embed</b><span>Page text chunks for semantic search.</span></div>
+    </div>
+  </div>
+
+  <div class="vlink"><div><i>↓</i>extract fields and embeddings</div></div>
+
+  <div class="tier"><div class="lbl">AI provider chain (the first provider that answers is used)</div>
+    <div class="row">
+      <div class="box ai"><b>OpenAI or Anthropic</b><span>Used when an API key is set in config/appsettings.json.</span></div>
+      <div class="arrow">→</div>
+      <div class="box ai"><b>Ollama (local)</b><span>llama3.2:3b + nomic-embed-text. Used when there is no key or the cloud call fails.</span></div>
+      <div class="arrow">→</div>
+      <div class="box ai"><b>Rule-based extractor</b><span>Last resort: always available, no AI needed. A circuit breaker skips a provider that keeps failing.</span></div>
+    </div>
+  </div>
+</div>
+</body></html>
